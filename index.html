@@ -998,5 +998,80 @@ window.addEventListener('load', () => {
   });
 });
 </script>
+<script>
+/* =======================================================
+   Информация об оплате ChatGPT из России
+   Добавляет ссылки на страницу chatgpt-payment.html
+   ======================================================= */
+(() => {
+  if (window.chatGPTPaymentInfoAdded) return;
+  window.chatGPTPaymentInfoAdded = true;
+
+  // Блок рядом с карточкой ChatGPT в разделе инструментов
+  const chatGPTCard = document.querySelector(
+    'a.tool-card[href="https://chatgpt.com/"]'
+  );
+
+  if (chatGPTCard) {
+    chatGPTCard.insertAdjacentHTML('afterend', `
+      <div
+        class="chatgpt-payment-box"
+        style="
+          grid-column: 1 / -1;
+          padding: 16px 18px;
+          border: 1px solid #e1d9f2;
+          border-radius: 14px;
+          background: #f8f5ff;
+          font-size: 14px;
+          line-height: 1.6;
+        "
+      >
+        <strong>Об оплате ChatGPT</strong><br>
+
+        Прямая оплата картой российского банка может быть недоступна.
+        Сначала проверьте бесплатную версию сервиса.
+
+        <br>
+
+        <a
+          href="chatgpt-payment.html"
+          style="font-weight: 700;"
+        >
+          Способы оплаты из России →
+        </a>
+      </div>
+    `);
+  }
+
+  // Напоминание в разделе разделения панорамы в ChatGPT
+  const splitHeading = document.querySelector(
+    '#split .section-heading'
+  );
+
+  if (splitHeading) {
+    splitHeading.insertAdjacentHTML('afterend', `
+      <p
+        class="chatgpt-payment-note"
+        style="
+          margin: 0 0 22px;
+          padding: 14px 16px;
+          border: 1px solid #e4dfeb;
+          border-radius: 12px;
+          background: #f8f5ff;
+          font-size: 14px;
+        "
+      >
+        Нужна платная подписка ChatGPT?
+        <a
+          href="chatgpt-payment.html"
+          style="font-weight: 700;"
+        >
+          Посмотреть способы оплаты и ограничения →
+        </a>
+      </p>
+    `);
+  }
+})();
+</script>
 </body>
 </html>
