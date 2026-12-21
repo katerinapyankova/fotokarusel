@@ -227,3 +227,29 @@ a:hover .link-arrow { transform: translate(3px,-3px); }
   .is-pending { display: none; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* =======================================================
+   Оформление информации об оплате ChatGPT
+   ======================================================= */
+
+.chatgpt-payment-link {
+  display: block;
+  grid-column: 1 / -1;
+  width: fit-content;
+  margin: -5px 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.chatgpt-payment-note {
+  margin: 8px 0 22px;
+  padding: 13px 16px;
+  border: 1px solid #e4dfeb;
+  border-radius: 12px;
+  background: #f8f5ff;
+  font-size: 14px;
+}
+
+.chatgpt-payment-note a {
+  font-weight: 700;
+}
