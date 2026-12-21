@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#17132d" name="theme-color"/>
+<meta content="Бесплатный урок: создайте бесшовную фотокарусель из восьми слайдов в Instagram с помощью Nano Banana или GPT Image." name="description"/>
+<title>Бесшовная фотокарусель в Instagram — бесплатный урок</title>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230071e3'/%3E%3Cpath d='M18 20h28v25H18zM24 20v-6m16 6v-6M18 29h28' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+<link href="styles.css" rel="stylesheet"/><link href="chameleon.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script><script defer="" src="enhancements.js"></script>
+</head>
+<body><div aria-hidden="true" class="ambient"><span class="ambient__orb ambient__orb--one"></span><span class="ambient__orb ambient__orb--two"></span><span class="ambient__orb ambient__orb--three"></span><span class="ambient__noise"></span></div>
+<a class="skip-link" href="#lesson-content">Перейти к уроку</a>
+<header class="site-header" id="top">
+<div class="header-inner"><a aria-label="Фотокарусель — к началу урока" class="brand" href="#overview"><svg aria-hidden="true" class="brand-mark" viewbox="0 0 40 40"><rect fill="currentColor" height="40" rx="12" width="40"></rect><path d="M12 13h16v14H12zM16 13V9m8 4V9M12 18h16" fill="none" stroke="white" stroke-linecap="round" stroke-width="1.7"></path><circle cx="17" cy="22.5" fill="white" r="1.4"></circle><path d="m19.5 25 3-4 3.5 5" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg><span>фотокарусель<span class="brand-dot">.</span></span></a>
+<nav aria-label="Основная навигация" class="desktop-top-nav"><a href="#gallery">Все слайды</a><a href="#panorama">Панорама</a><a href="#slides">Слайды 3–8</a><a href="#publish">Публикация</a></nav>
+<a class="header-cta" href="#start">Начать урок <span aria-hidden="true">↗</span></a>
+</div><div aria-hidden="true" class="reading-progress"><span id="reading-progress-bar"></span></div>
+</header>
+<div class="mobile-nav-wrap"><button aria-controls="mobile-contents" aria-expanded="false" class="mobile-nav-toggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><span>Содержание урока</span><span class="mobile-current" id="mobile-current">Начало</span><svg aria-hidden="true" class="chevron" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></button><nav aria-label="Содержание урока на мобильном" class="mobile-contents" hidden="" id="mobile-contents"></nav></div>
+<main id="lesson-content">
+<section aria-labelledby="hero-title" class="hero" data-section="overview" id="overview">
+<div aria-hidden="true" class="hero-orb hero-orb--one"></div><div aria-hidden="true" class="hero-orb hero-orb--two"></div>
+<div class="hero-inner">
+<div class="hero-copy"><div class="hero-badge"><span></span>Бесплатный урок · для новичков</div>
+<h1 id="hero-title">Бесшовная<br/><span>фотокарусель</span><br/>в Instagram</h1>
+<p class="hero-subtitle">8 слайдов <span>·</span> Nano Banana / GPT Image <span>·</span> ChatGPT</p>
+<p class="hero-description">Повторите карусель с хамелеоном один в один. У каждого слайда — свой готовый промпт. Просто копируйте, генерируйте и сохраняйте.</p>
+<div class="hero-actions"><a class="button button--primary" href="#start">Начать с подготовки <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a><button class="button button--secondary" data-alt="Пример готовой панорамы с хамелеоном для первых двух слайдов" data-lightbox="assets/panorama-example.webp" type="button">Посмотреть результат <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg></button></div><a class="hero-tool-link syntx-link syntx-link" href="https://syntx.ai/welcome/GS0yTd3X" rel="sponsored noopener noreferrer" target="_blank"><span aria-hidden="true" class="mini-logo">S</span><span>Создавать в <strong>SYNTX.AI</strong></span><span aria-hidden="true" class="link-arrow">↗</span></a>
+<div class="hero-meta"><span><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>В своём темпе</span><span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg>Без дизайна и монтажа</span></div>
+</div>
+<div aria-label="Пример панорамной карусели с хамелеоном" class="hero-visual" data-tilt=""><div class="hero-image-shell"><img alt="Панорама с хамелеоном, разделённая на два вертикальных слайда" fetchpriority="high" height="1024" src="assets/panorama-example.webp" width="1535"/><div aria-hidden="true" class="hero-seam"><span>1</span><span>2</span></div></div><div class="floating-pill floating-pill--top"><span class="status-dot"></span>Одна панорама · 3:2</div><div class="floating-pill floating-pill--bottom"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 5h11v14H8zM5 8H3v14h11v-3"></path></svg>2 бесшовных слайда · 3:4</div></div>
+</div>
+<a aria-label="Прокрутить к содержанию" class="scroll-cue" href="#start"><span>Начнём по порядку</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg></a>
+</section>
+<div class="lesson-layout">
+<aside class="sidebar"><nav aria-label="Содержание урока" class="sidebar-nav"><p class="sidebar-label">Содержание</p><div id="desktop-contents"></div><div class="sidebar-help"><span>Нужен исходник?</span><a download="chameleon-reference.png" href="assets/chameleon-reference.png">Скачать хамелеона <span aria-hidden="true">↓</span></a><a class="animated-link" href="GITHUB_PAGES.html" target="_blank">Инструкция для GitHub ↗</a></div></nav></aside>
+<div class="lesson-flow">
+<section aria-labelledby="start-title" class="lesson-section" data-section="start" id="start"><div class="section-heading"><p class="eyebrow">Перед началом</p><h2 id="start-title">Инструменты и исходник</h2></div>
+<aside class="callout callout--success"><span aria-hidden="true" class="callout__icon">✓</span><div><h3>Что вы сделаете</h3><p>Повторите один в один карусель с хамелеоном: создадите панораму для первых двух слайдов, ещё шесть отдельных изображений, разделите панораму и опубликуете результат. Видео в этом уроке нет.</p></div></aside>
+<p class="intro-note">Никаких «базовых» промптов и ручной сборки: у каждого слайда ниже есть свой законченный английский промпт. Копируйте его целиком. Русский текст рядом — это полный перевод для понимания, а не второй промпт для отправки.</p>
+<div class="tool-grid">
+<a class="tool-card syntx-link" href="https://syntx.ai/welcome/GS0yTd3X" rel="sponsored noopener noreferrer" target="_blank"><span class="tool-card__icon tool-card__icon--blue">S</span><div><h3>SYNTX.AI</h3><p>Раздел «Изображения» для Nano Banana или GPT Image.</p><span class="text-link">Открыть SYNTX.AI ↗</span></div></a>
+<a class="tool-card" href="https://chatgpt.com/" rel="noopener" target="_blank"><span class="tool-card__icon tool-card__icon--dark">C</span><div><h3>ChatGPT</h3><p>Техническое разделение готовой панорамы на два файла.</p><span class="text-link">Открыть ChatGPT ↗</span></div></a>
+</div>
+<p>•  Одно исходное изображение хамелеона, которое вы используете.</p><p class="muted">В интерфейсе выберите доступное качество. Актуальные условия и цены проверяйте в своём аккаунте; платная подписка для прохождения самого урока заранее не требуется.</p>
+</section>
+<section aria-labelledby="order-title" class="lesson-section" data-section="order" id="order"><div class="section-heading"><p class="eyebrow">Маршрут урока</p><h2 id="order-title">Порядок слайдов</h2><p class="section-lead">Сначала создаём общую панораму для первых двух слайдов, затем шесть отдельных изображений.</p></div>
+<div class="route-grid"><a class="route-card" href="#panorama"><span class="route-card__num">01–02</span><div><h3>Слайды 1–2</h3><p>Одна горизонтальная панорама 3:2, разделённая ровно пополам на два вертикальных слайда 3:4.</p></div><span aria-hidden="true" class="route-arrow">↗</span></a>
+<a class="route-card" href="#slide-3"><span class="route-card__num">03</span><div><h3>Слайд 3</h3><p>«СЕКРЕТ В ТОМ, ЧТО ЭТО НЕ ДВА ФОТО. ЭТО ОДНА ПАНОРАМА!»</p></div><span aria-hidden="true" class="route-arrow">↗</span></a>
+<a class="route-card" href="#slide-4"><span class="route-card__num">04</span><div><h3>Слайд 4</h3><p>«А МОЖНО СДЕЛАТЬ ЕЩЁ ЭФФЕКТНЕЕ!»</p></div><span aria-hidden="true" class="route-arrow">↗</span></a>
+<a class="route-card" href="#slide-5"><span class="route-card__num">05</span><div><h3>Слайд 5</h3><p>«НИ ФОТОГРАФОМ, НИ ДИЗАЙНЕРОМ БЫТЬ НЕ НУЖНО!»</p></div><span aria-hidden="true" class="route-arrow">↗</span></a>
+<a class="route-card" href="#slide-6"><span class="route-card__num">06</span><div><h3>Слайд 6</h3><p>«Заставь подписчиков остановиться.» и пояснение.</p></div><span aria-hidden="true" class="route-arrow">↗</span></a>
+<a class="route-card" href="#slide-7"><span class="route-card__num">07</span><div><h3>Слайд 7</h3><p>про развитие блога и заработок.</p></div><span aria-hidden="true" class="route-arrow">↗</span></a>
+<a class="route-card" href="#slide-8"><span class="route-card__num">08</span><div><h3>Слайд 8</h3><p>«ПЕРВЫЙ ШАГ — ЗА ВАМИ!» и переход в Telegram.</p></div><span aria-hidden="true" class="route-arrow">↗</span></a></div>
+<aside class="callout callout--note"><span aria-hidden="true" class="callout__icon">→</span><div><h3>Как повторять карусель</h3><p>Сначала выполните следующий пункт  3 для слайдов 1–2. Затем по очереди откройте блоки слайдов 3, 4, 5, 6, 7 и 8. Для каждого блока: загрузите один указанный файл → скопируйте один полный английский промпт → сгенерируйте → проверьте текст → сохраните результат. Ничего самостоятельно переносить из одного промпта в другой не нужно.</p></div></aside>
+</section><section aria-labelledby="gallery-title" class="lesson-section carousel-gallery" data-section="gallery" id="gallery">
+<div class="section-heading"><p class="eyebrow">Результат · 8 кадров</p><h2 id="gallery-title">Вся карусель — <span class="gradient-text">в одной ленте</span></h2><p class="section-lead">Листайте свайпом или стрелками. Нажмите на готовый слайд, чтобы рассмотреть детали и скачать его.</p></div>
+<div class="gallery-shell">
+<div class="gallery-toolbar"><p aria-live="polite" id="gallery-status"><strong>2</strong> из 8 слайдов готовы</p><div class="gallery-arrows"><button aria-label="Предыдущий слайд" class="round-button" id="gallery-prev" type="button">←</button><button aria-label="Следующий слайд" class="round-button" id="gallery-next" type="button">→</button></div></div>
+<div aria-label="Галерея слайдов карусели" class="slide-track" id="slide-track" tabindex="0"><article class="slide-card is-ready" data-slide="1">
+<button aria-label="Увеличить слайд 1" class="slide-preview" data-alt="Слайд 1: Панорама · левая часть" data-download="assets/slides/slide-01.webp" data-gallery-index="0" data-lightbox="assets/slides/slide-01.webp" type="button"><img alt="Слайд 1: Панорама · левая часть" decoding="async" height="1024" loading="lazy" src="assets/slides/slide-01.webp" width="768"/><span class="slide-number">01</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 1</h3><p>Панорама · левая часть</p></div><span class="slide-state">Готов · 3:4</span><a class="slide-download animated-link" download="slide-01.webp" href="assets/slides/slide-01.webp">Скачать WebP <span aria-hidden="true">↓</span></a></div>
+</article><article class="slide-card is-ready" data-slide="2">
+<button aria-label="Увеличить слайд 2" class="slide-preview" data-alt="Слайд 2: Панорама · правая часть" data-download="assets/slides/slide-02.webp" data-gallery-index="1" data-lightbox="assets/slides/slide-02.webp" type="button"><img alt="Слайд 2: Панорама · правая часть" decoding="async" height="1024" loading="lazy" src="assets/slides/slide-02.webp" width="768"/><span class="slide-number">02</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 2</h3><p>Панорама · правая часть</p></div><span class="slide-state">Готов · 3:4</span><a class="slide-download animated-link" download="slide-02.webp" href="assets/slides/slide-02.webp">Скачать WebP <span aria-hidden="true">↓</span></a></div>
+</article><article class="slide-card is-pending" data-slide="3">
+<button aria-label="Увеличить слайд 3" class="slide-preview" data-alt="Слайд 3: Секрет — одна панорама" data-download="assets/slides/slide-03.webp" data-gallery-index="2" data-lightbox="assets/slides/slide-03.webp" disabled="" type="button"><img alt="Место для слайда 3; файл slide-03.webp пока не добавлен" data-slide-src="assets/slides/slide-03.webp" decoding="async" height="1024" loading="lazy" src="assets/placeholders/slide-03.svg" width="768"/><span class="slide-number">03</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 3</h3><p>Секрет — одна панорама</p></div><span class="slide-state">Ожидает WEBP/PNG/JPG</span><a class="slide-download animated-link" download="slide-03.webp" hidden="" href="assets/slides/slide-03.webp">Скачать WEBP ↓</a></div>
+</article><article class="slide-card is-pending" data-slide="4">
+<button aria-label="Увеличить слайд 4" class="slide-preview" data-alt="Слайд 4: Ещё эффектнее" data-download="assets/slides/slide-04.webp" data-gallery-index="3" data-lightbox="assets/slides/slide-04.webp" disabled="" type="button"><img alt="Место для слайда 4; файл slide-04.webp пока не добавлен" data-slide-src="assets/slides/slide-04.webp" decoding="async" height="1024" loading="lazy" src="assets/placeholders/slide-04.svg" width="768"/><span class="slide-number">04</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 4</h3><p>Ещё эффектнее</p></div><span class="slide-state">Ожидает WEBP/PNG/JPG</span><a class="slide-download animated-link" download="slide-04.webp" hidden="" href="assets/slides/slide-04.webp">Скачать WEBP ↓</a></div>
+</article><article class="slide-card is-pending" data-slide="5">
+<button aria-label="Увеличить слайд 5" class="slide-preview" data-alt="Слайд 5: Без фотографа и дизайнера" data-download="assets/slides/slide-05.webp" data-gallery-index="4" data-lightbox="assets/slides/slide-05.webp" disabled="" type="button"><img alt="Место для слайда 5; файл slide-05.webp пока не добавлен" data-slide-src="assets/slides/slide-05.webp" decoding="async" height="1024" loading="lazy" src="assets/placeholders/slide-05.svg" width="768"/><span class="slide-number">05</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 5</h3><p>Без фотографа и дизайнера</p></div><span class="slide-state">Ожидает WEBP/PNG/JPG</span><a class="slide-download animated-link" download="slide-05.webp" hidden="" href="assets/slides/slide-05.webp">Скачать WEBP ↓</a></div>
+</article><article class="slide-card is-pending" data-slide="6">
+<button aria-label="Увеличить слайд 6" class="slide-preview" data-alt="Слайд 6: Остановите внимание" data-download="assets/slides/slide-06.webp" data-gallery-index="5" data-lightbox="assets/slides/slide-06.webp" disabled="" type="button"><img alt="Место для слайда 6; файл slide-06.webp пока не добавлен" data-slide-src="assets/slides/slide-06.webp" decoding="async" height="1024" loading="lazy" src="assets/placeholders/slide-06.svg" width="768"/><span class="slide-number">06</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 6</h3><p>Остановите внимание</p></div><span class="slide-state">Ожидает WEBP/PNG/JPG</span><a class="slide-download animated-link" download="slide-06.webp" hidden="" href="assets/slides/slide-06.webp">Скачать WEBP ↓</a></div>
+</article><article class="slide-card is-pending" data-slide="7">
+<button aria-label="Увеличить слайд 7" class="slide-preview" data-alt="Слайд 7: Блог, подписчики и заработок" data-download="assets/slides/slide-07.webp" data-gallery-index="6" data-lightbox="assets/slides/slide-07.webp" disabled="" type="button"><img alt="Место для слайда 7; файл slide-07.webp пока не добавлен" data-slide-src="assets/slides/slide-07.webp" decoding="async" height="1024" loading="lazy" src="assets/placeholders/slide-07.svg" width="768"/><span class="slide-number">07</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 7</h3><p>Блог, подписчики и заработок</p></div><span class="slide-state">Ожидает WEBP/PNG/JPG</span><a class="slide-download animated-link" download="slide-07.webp" hidden="" href="assets/slides/slide-07.webp">Скачать WEBP ↓</a></div>
+</article><article class="slide-card is-pending" data-slide="8">
+<button aria-label="Увеличить слайд 8" class="slide-preview" data-alt="Слайд 8: Первый шаг — за вами" data-download="assets/slides/slide-08.webp" data-gallery-index="7" data-lightbox="assets/slides/slide-08.webp" disabled="" type="button"><img alt="Место для слайда 8; файл slide-08.webp пока не добавлен" data-slide-src="assets/slides/slide-08.webp" decoding="async" height="1024" loading="lazy" src="assets/placeholders/slide-08.svg" width="768"/><span class="slide-number">08</span><span aria-hidden="true" class="slide-expand">↗</span></button>
+<div class="slide-info"><div><h3>Слайд 8</h3><p>Первый шаг — за вами</p></div><span class="slide-state">Ожидает WEBP/PNG/JPG</span><a class="slide-download animated-link" download="slide-08.webp" hidden="" href="assets/slides/slide-08.webp">Скачать WEBP ↓</a></div>
+</article></div>
+<div class="gallery-footer"><div aria-label="Быстрый переход к слайду" class="slide-dots"><button aria-current="true" aria-label="Перейти к слайду 1" class="slide-dot active" data-slide-to="1" type="button"></button><button aria-label="Перейти к слайду 2" class="slide-dot" data-slide-to="2" type="button"></button><button aria-label="Перейти к слайду 3" class="slide-dot" data-slide-to="3" type="button"></button><button aria-label="Перейти к слайду 4" class="slide-dot" data-slide-to="4" type="button"></button><button aria-label="Перейти к слайду 5" class="slide-dot" data-slide-to="5" type="button"></button><button aria-label="Перейти к слайду 6" class="slide-dot" data-slide-to="6" type="button"></button><button aria-label="Перейти к слайду 7" class="slide-dot" data-slide-to="7" type="button"></button><button aria-label="Перейти к слайду 8" class="slide-dot" data-slide-to="8" type="button"></button></div><span class="gallery-counter"><b id="gallery-current">01</b> / 08</span></div>
+</div>
+<p class="gallery-author-note" id="gallery-author-note"><span>Автору:</span> готовы слайды 1–2. Добавьте файлы <code>slide-03.webp</code> … <code>slide-08.webp</code> в <code>assets/slides/</code> — сайт обнаружит их автоматически. Эта подсказка исчезнет, когда будут заполнены все слоты.</p>
+</section>
+<section aria-labelledby="panorama-title" class="lesson-section" data-section="panorama" id="panorama"><div class="section-heading"><p class="eyebrow">Шаг 1 · слайды 1–2</p><h2 id="panorama-title">Панорама сразу с текстом</h2><p class="section-lead">Сначала пробуем создать готовую панораму с двумя надписями за одну генерацию.</p></div>
+<div class="subsection" id="panorama-settings"><h3><span class="step-number">01</span>Настройки и первая генерация</h3><ol class="steps-list">
+<li><span>1</span><p>Откройте <a class="syntx-link animated-link" href="https://syntx.ai/welcome/GS0yTd3X" rel="sponsored noopener noreferrer" target="_blank">SYNTX AI</a> → «Изображения» → Nano Banana или GPT image</p></li>
+<li><span>2</span><p>Установите ГОРИЗОНТАЛЬНЫЙ формат 3:2. НE выбирайте вертикальные 2:3.</p></li>
+<li><span>3</span><p>Загрузите ОДНО исходное изображение хамелеона. Это изображение приведено ниже. Скачивай его.</p></li>
+<li><span>4</span><p>Скопируйте английский промпт ниже целиком и запустите генерацию. Обе надписи уже включены в него.</p></li>
+</ol>
+<div class="reference-grid">
+<figure class="lesson-figure reference-figure"><button aria-label="Увеличить изображение: Исходное изображение хамелеона для генерации" class="image-zoom" data-alt="Исходное изображение хамелеона для генерации" data-lightbox="assets/chameleon-reference.webp" type="button"><img alt="Исходное изображение хамелеона для генерации" loading="lazy" src="assets/chameleon-reference.webp"/><span class="zoom-hint"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6"></path></svg>Увеличить</span></button><a class="image-download" download="chameleon-reference.png" href="assets/chameleon-reference.png"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14"></path></svg>Скачать исходник</a><figcaption>Исходник хамелеона. Скачайте и загрузите его в генератор.</figcaption></figure>
+<figure class="lesson-figure settings-figure"><button aria-label="Увеличить изображение: Скриншот панели настроек генератора изображений" class="image-zoom" data-alt="Скриншот панели настроек генератора изображений" data-lightbox="assets/generator-settings.webp" type="button"><img alt="Скриншот панели настроек генератора изображений" loading="lazy" src="assets/generator-settings.webp"/><span class="zoom-hint"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6"></path></svg>Увеличить</span></button><figcaption>Пример панели настроек. Выберите Nano Banana и горизонтальный формат 3:2.</figcaption></figure>
+</div>
+<div class="prompt-section-heading"><span class="mini-eyebrow">Готово к копированию</span><h3>Полный промпт для панорамы слайдов 1–2</h3></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно исходное изображение хамелеона. Никаких других референсов.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><strong>Текст на изображении</strong></div><p>Слева:<br/>ЭТО НЕ ДВЕ КАРТИНКИ. ЭТО ОДНО ИЗОБРАЖЕНИЕ, КОТОРОЕ ПРОДОЛЖАЕТСЯ В КАРУСЕЛИ</p>
+<p>Справа:<br/>И ТЫ МОЖЕШЬ СОЗДАТЬ ТАКОЕ САМОСТОЯТЕЛЬНО. ДАЖЕ ЕСЛИ НИКОГДА НЕ РАБОТАЛ С НЕЙРОСЕТЯМИ</p></div>
+<div class="prompt-card" id="prompt-panorama">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Полный промпт для панорамы</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-panorama-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-panorama-text" tabindex="0">Use the ONE uploaded image as the visual reference. Extend it naturally to the RIGHT and create ONE continuous panoramic composition in a precise 3:2 aspect ratio, designed to be split vertically into two equal 3:4 Instagram carousel slides.
+
+Preserve the chameleon's recognizable appearance, anatomy, proportions, scale pattern, colors and distinctive curled tail.
+
+Place the entire head and the most expressive part of the chameleon in the LEFT half. Let its body continue naturally across the exact vertical center into the RIGHT half, with the curled tail visible on the right.
+
+Continue the same stone ledge, Mediterranean architecture, perspective, lighting, shadows and color palette across the entire panorama. The center must not look like a border between two pictures.
+
+Add this exact Russian headline on the LEFT half, with safe margins and without crossing the vertical center:
+“ЭТО НЕ ДВЕ КАРТИНКИ. ЭТО ОДНО ИЗОБРАЖЕНИЕ, КОТОРОЕ ПРОДОЛЖАЕТСЯ В КАРУСЕЛИ”
+
+Add this exact Russian headline on the RIGHT half, with safe margins and without crossing the vertical center:
+“И ТЫ МОЖЕШЬ СОЗДАТЬ ТАКОЕ САМОСТОЯТЕЛЬНО. ДАЖЕ ЕСЛИ НИКОГДА НЕ РАБОТАЛ С НЕЙРОСЕТЯМИ”
+
+Use large bold modern dark-brown Cyrillic sans-serif typography with clear line breaks. The text must not cover the chameleon's head, eyes or other important details. Do not add any other text, logos or watermarks.
+
+Premium photorealistic editorial photography, detailed realistic textures, warm beige stone and soft natural light. Preserve ONE continuous 3:2 panorama with no visible dividing line, no split screen, no collage, no frame and no duplicated chameleon.</pre>
+</div>
+<details class="translation" id="translation-panorama"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Используй ОДНО загруженное изображение как визуальный референс. Естественно продолжи его ВПРАВО и создай ОДНУ цельную панорамную композицию точно в пропорции 3:2. Позже она будет разделена по вертикали на два равных слайда 3:4 для карусели Instagram.
+
+Сохрани узнаваемую внешность хамелеона: анатомию, пропорции, рисунок чешуи, цвета и характерный закрученный хвост.
+
+Размести всю голову и самую выразительную часть хамелеона в ЛЕВОЙ половине. Тело должно естественно продолжаться через точный вертикальный центр в ПРАВУЮ половину, а закрученный хвост должен быть виден справа.
+
+Продолжи тот же каменный парапет, средиземноморскую архитектуру, перспективу, освещение, тени и цветовую палитру по всей панораме. Центр не должен выглядеть как граница между двумя картинками.
+
+Добавь в ЛЕВОЙ половине точный русский заголовок, соблюдая безопасные отступы и не пересекая вертикальный центр:
+«ЭТО НЕ ДВЕ КАРТИНКИ. ЭТО ОДНО ИЗОБРАЖЕНИЕ, КОТОРОЕ ПРОДОЛЖАЕТСЯ В КАРУСЕЛИ»
+
+Добавь в ПРАВОЙ половине точный русский заголовок, соблюдая безопасные отступы и не пересекая вертикальный центр:
+«И ТЫ МОЖЕШЬ СОЗДАТЬ ТАКОЕ САМОСТОЯТЕЛЬНО. ДАЖЕ ЕСЛИ НИКОГДА НЕ РАБОТАЛ С НЕЙРОСЕТЯМИ»
+
+Используй крупный жирный современный тёмно-коричневый шрифт без засечек с поддержкой кириллицы и аккуратные переносы строк. Текст не должен перекрывать голову, глаза и другие важные детали хамелеона. Не добавляй другие надписи, логотипы и водяные знаки.
+
+Премиальная фотореалистичная редакционная фотография, детализированные реалистичные текстуры, тёплый бежевый камень и мягкий естественный свет. Сохрани ОДНУ цельную панораму 3:2 без видимой линии разделения, разделённого экрана, коллажа, рамки и дублирования хамелеона.</div></details>
+<p class="muted">Сохраните удачный результат как «панорама_финал». Не разделяйте его до проверки надписей.</p>
+</div>
+<div class="subsection" id="panorama-check"><h3><span class="step-number">02</span>Проверка результата</h3><ul class="check-list">
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>В кадре один хамелеон, его голова целиком слева, тело проходит через центр, хвост виден справа.</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>Камень, архитектура, свет и перспектива продолжаются через центр без видимого шва.</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>Обе надписи находятся каждая в своей половине, не пересекают центр и не закрывают лицо.</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>Каждое русское слово совпадает с текстом урока, буквы не искажены.</span></li>
+</ul>
+<aside class="callout callout--success"><span aria-hidden="true" class="callout__icon">✓</span><div><h3>Если всё получилось</h3><p>Переходите сразу к части 4 и разделите готовую панораму. Делать вариант без текста не нужно.</p></div></aside>
+<h3 class="example-title">Вот как должно выглядеть полученное изображение</h3>
+<figure class="lesson-figure panorama-figure"><button aria-label="Увеличить изображение: Пример правильной непрерывной панорамы с хамелеоном и надписями" class="image-zoom" data-alt="Пример правильной непрерывной панорамы с хамелеоном и надписями" data-lightbox="assets/panorama-example.webp" type="button"><img alt="Пример правильной непрерывной панорамы с хамелеоном и надписями" loading="lazy" src="assets/panorama-example.webp"/><span class="zoom-hint"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6"></path></svg>Увеличить</span></button><figcaption>Пример панорамы: одна сцена продолжается через центральную линию.</figcaption></figure>
+<div class="important-note"><strong>Важно для следующих шагов</strong><p>ЭТО СГЕНЕРИРОВАННОЕ ИЗОБРАЖЕНИЕ ХАМЕЛЕОНА ВСТАВЛЯТЬ ВО ПОСЛЕДУЮЩИЕ ПРОМПТЫ В КАЧЕСТВЕ РЕФЕРНСА (ИСХОДНОГО ИЗОБРАЖЕНИЯ)</p></div>
+</div>
+<div class="subsection troubleshooting" id="troubleshooting"><div class="subsection-title-row"><span class="step-number">03</span><div><p class="mini-eyebrow">Если что-то пошло не так</p><h3>Буквы искажены: два запасных решения</h3></div></div>
+<aside class="callout callout--warning"><span aria-hidden="true" class="callout__icon">!</span><div><h3>Решение 1 — попробуйте GPT Image</h3><p>Откройте «Изображения», в списке моделей выберите GPT Image вместо Nano Banana. Снова загрузите одно исходное изображение хамелеона, установите 3:2 и отправьте ТОТ ЖЕ САМЫЙ полный промпт из части 3.1 — уже с двумя надписями. Проверьте результат по чек-листу выше.</p></div></aside>
+<p>Если и в GPT Image надписи получаются с ошибками, сделайте работу в два отдельных шага.</p>
+<details class="fallback-details" open=""><summary><span><span class="fallback-letter">А</span><span><strong>Создайте чистую панораму без текста</strong><small>Загрузите один исходник хамелеона · формат 3:2</small></span></span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></summary><div class="fallback-details__body">
+<p>Загрузите одно исходное изображение хамелеона. Используйте формат 3:2 и этот самостоятельный промпт:</p>
+<div class="prompt-card" id="prompt-clean">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Панорама без текста</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-clean-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-clean-text" tabindex="0">Use the ONE uploaded image as the visual reference. Extend it naturally to the RIGHT and create ONE continuous panoramic composition in a precise 3:2 aspect ratio, designed to be split vertically into two equal 3:4 Instagram carousel slides.
+
+Preserve the chameleon's recognizable appearance, anatomy, proportions, scale pattern, colors and distinctive curled tail.
+
+Place the entire head and the most expressive part of the chameleon in the LEFT half. Let its body continue naturally across the exact vertical center into the RIGHT half, with the curled tail visible on the right.
+
+Continue the same stone ledge, Mediterranean architecture, perspective, lighting, shadows and color palette across the entire panorama. The center must not look like a border between two pictures.
+
+Create the panorama completely WITHOUT text. Leave clean empty areas for two future headlines, one in each half. Do not add letters, captions, logos or watermarks.
+
+Premium photorealistic editorial photography, detailed realistic textures, warm beige stone and soft natural light. Preserve ONE continuous 3:2 panorama with no visible dividing line, no split screen, no collage, no frame and no duplicated chameleon.</pre>
+</div>
+<details class="translation" id="translation-clean"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Используй ОДНО загруженное изображение как визуальный референс. Естественно продолжи его ВПРАВО и создай ОДНУ цельную панорамную композицию точно в пропорции 3:2. Позже она будет разделена по вертикали на два равных слайда 3:4 для карусели Instagram.
+
+Сохрани узнаваемую внешность хамелеона: анатомию, пропорции, рисунок чешуи, цвета и характерный закрученный хвост.
+
+Размести всю голову и самую выразительную часть хамелеона в ЛЕВОЙ половине. Тело должно естественно продолжаться через точный вертикальный центр в ПРАВУЮ половину, а закрученный хвост должен быть виден справа.
+
+Продолжи тот же каменный парапет, средиземноморскую архитектуру, перспективу, освещение, тени и цветовую палитру по всей панораме. Центр не должен выглядеть как граница между двумя картинками.
+
+Создай панораму полностью БЕЗ текста. Оставь чистые свободные области для двух будущих заголовков — по одному в каждой половине. Не добавляй буквы, подписи, логотипы и водяные знаки.
+
+Премиальная фотореалистичная редакционная фотография, детализированные реалистичные текстуры, тёплый бежевый камень и мягкий естественный свет. Сохрани ОДНУ цельную панораму 3:2 без видимой линии разделения, разделённого экрана, коллажа, рамки и дублирования хамелеона.</div></details>
+<p class="muted">Проверьте персонажа и центр. Если композиция не удалась, повторите эту генерацию без добавления текста.</p></div></details>
+<details class="fallback-details"><summary><span><span class="fallback-letter">Б</span><span><strong>Добавьте текст на готовую панораму</strong><small>Загрузите панораму без текста, полученную в шаге А</small></span></span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></summary><div class="fallback-details__body">
+<p>Загрузите полученную панораму БЕЗ текста обратно в генератор. Исходного хамелеона вторым файлом добавлять не нужно. Используйте этот самостоятельный промпт:</p><div class="on-image"><p>EN — полный промпт для копирования</p></div>
+<div class="prompt-card" id="prompt-add-text">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Добавление текста</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-add-text-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-add-text-text" tabindex="0">Edit the uploaded panorama. Do not move or redesign the chameleon, architecture, lighting, colors or framing.
+
+Add the exact Russian headline on the LEFT half, with safe margins and without crossing the vertical center:
+“ЭТО НЕ ДВЕ КАРТИНКИ. ЭТО ОДНО ИЗОБРАЖЕНИЕ, КОТОРОЕ ПРОДОЛЖАЕТСЯ В КАРУСЕЛИ”
+
+Add the exact Russian headline on the RIGHT half, with safe margins and without crossing the vertical center:
+“И ТЫ МОЖЕШЬ СОЗДАТЬ ТАКОЕ САМОСТОЯТЕЛЬНО. ДАЖЕ ЕСЛИ НИКОГДА НЕ РАБОТАЛ С НЕЙРОСЕТЯМИ”
+
+Use large bold modern dark-brown Cyrillic sans-serif typography with clear line breaks. The text must not cover the chameleon's head, eyes or other important details. Do not add any other text, logos or watermarks. Preserve ONE continuous 3:2 panorama.</pre>
+</div>
+<details class="translation" id="translation-add-text"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Отредактируй загруженную панораму. Не перемещай и не изменяй хамелеона, архитектуру, освещение, цвета и кадрирование.
+
+Добавь в ЛЕВОЙ половине точный русский заголовок, соблюдая безопасные отступы и не пересекая вертикальный центр:
+«ЭТО НЕ ДВЕ КАРТИНКИ. ЭТО ОДНО ИЗОБРАЖЕНИЕ, КОТОРОЕ ПРОДОЛЖАЕТСЯ В КАРУСЕЛИ»
+
+Добавь в ПРАВОЙ половине точный русский заголовок, соблюдая безопасные отступы и не пересекая вертикальный центр:
+«И ТЫ МОЖЕШЬ СОЗДАТЬ ТАКОЕ САМОСТОЯТЕЛЬНО. ДАЖЕ ЕСЛИ НИКОГДА НЕ РАБОТАЛ С НЕЙРОСЕТЯМИ»
+
+Используй крупный жирный современный тёмно-коричневый шрифт без засечек с поддержкой кириллицы и аккуратные переносы строк. Текст не должен перекрывать голову, глаза и другие важные детали хамелеона. Не добавляй другие надписи, логотипы и водяные знаки. Сохрани ОДНУ цельную панораму 3:2.</div></details>
+<p class="muted">Проверьте каждое слово. Сохраните исправленный файл как «панорама_финал».</p></div></details>
+</div></section>
+<section aria-labelledby="split-title" class="lesson-section" data-section="split" id="split"><div class="section-heading"><p class="eyebrow">Шаг 2</p><h2 id="split-title">Разделите панораму в ChatGPT</h2><p class="section-lead">Получим два отдельных файла одинакового размера — без обрезки и изменения изображения.</p></div>
+<ol class="steps-list">
+<li><span>1</span><p>Откройте новый чат в ChatGPT.</p></li>
+<li><span>2</span><p>Нажмите «+» → «Добавить фото и файлы» и загрузите «панорама_финал».</p></li>
+<li><span>3</span><p>Вставьте запрос ниже и дождитесь двух отдельных файлов.</p></li>
+<li><span>4</span><p>Скачайте 01_left.png и 02_right.png. Это слайды 1 и 2.</p></li>
+</ol>
+<div class="prompt-card" id="prompt-split">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">RU</span><div><strong>Запрос для ChatGPT</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-split-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-split-text" tabindex="0">Раздели прикреплённую панорамную фотографию на две абсолютно равные вертикальные части.
+
+Это техническая обработка исходного изображения, а не новая генерация.
+
+1. Сначала определи фактический размер исходного изображения.
+2. Разрежь его строго по вертикальной центральной линии: x = ширина / 2.
+3. Левая половина должна стать первым отдельным изображением.
+4. Правая половина должна стать вторым отдельным изображением.
+5. Не изменяй содержание фотографии и не перерисовывай детали.
+6. Не растягивай, не сжимай и не кадрируй половины дополнительно.
+7. Не добавляй рамки, поля или отступы.
+8. Сохрани исходную высоту и качество.
+
+Назови файлы 01_left.png и 02_right.png. Дай каждый файл отдельной ссылкой для скачивания и напиши размер каждого файла в пикселях.
+
+Например, панорама 2160 × 1440 px должна дать два файла по 1080 × 1440 px. Если исходник другого размера, ориентируемся на его фактическую ширину и высоту.</pre>
+</div>
+<div class="size-example"><span class="size-example__icon">½</span><p>Пример: панорама 2160 × 1440 px должна дать два файла по 1080 × 1440 px. Если размер исходника другой, ширина каждого результата должна быть ровно половиной исходной, а высота — неизменной.</p></div>
+<div class="section-next"><span>Панорама разделена?</span><a class="button button--primary" href="#slides">Перейти к слайдам 3–8 <span aria-hidden="true">→</span></a></div></section>
+<section aria-labelledby="slides-title" class="lesson-section" data-section="slides" id="slides"><div class="section-heading"><p class="eyebrow">Шаг 3</p><h2 id="slides-title">Создайте отдельные слайды 3–8</h2></div>
+<p>Откройте «Изображения» и выберите Nano Banana. Если модель портит кириллицу, выберите в том же разделе GPT Image. Установите ВЕРТИКАЛЬНЫЙ формат 3:4.</p>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Одно простое правило для каждого блока</h3><p>Для слайдов 3–8 загружайте ТОЛЬКО ОДНО полученное сгенерированное  изображение хамелеона, где видно всего хамелеона. Затем скопируйте полный английский промпт нужного слайда целиком.</p></div></aside>
+<div aria-label="Быстрый переход к слайдам" class="slide-jump"><a href="#slide-3"><span>3</span><small>Панорама</small></a><a href="#slide-4"><span>4</span><small>Эффектнее</small></a><a href="#slide-5"><span>5</span><small>Без дизайнера</small></a><a href="#slide-6"><span>6</span><small>Остановить</small></a><a href="#slide-7"><span>7</span><small>Деньги</small></a><a href="#slide-8"><span>8</span><small>Telegram</small></a></div></section>
+<section aria-labelledby="slide-3-title" class="lesson-section" data-section="slide-3" id="slide-3"><div class="section-heading"><p class="eyebrow">Слайд 3 из 8</p><h2 id="slide-3-title">Одна панорама</h2></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно полученное изображение хамелеона.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v14H4zM8 15l2.5-3 2 2 2.5-4 3 5"></path></svg><strong>Текст на изображении</strong></div><p>СЕКРЕТ В ТОМ, ЧТО ЭТО НЕ ДВА ФОТО. ЭТО ОДНА ПАНОРАМА!</p></div>
+<div class="prompt-card" id="prompt-slide-3">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Промпт для копирования</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-slide-3-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-slide-3-text" tabindex="0">Create a vertical 3:4 premium editorial Instagram carousel slide. Use the uploaded chameleon reference as the exact subject reference. Preserve the chameleon's identity with maximum fidelity: same body shape, anatomy, proportions, skin texture, scale pattern, colors, eye shape, gaze, and distinctive curled tail. Do not redesign or stylize the animal.
+
+Scene: warm Mediterranean beige sandstone architecture, a sunlit stone wall and parapet, subtle architectural depth, soft natural shadows, a hint of blue sky and softly blurred cypress trees. Premium photorealistic luxury editorial advertising aesthetic, refined composition, crisp realistic textures.
+
+Composition: place the chameleon in the lower-right area, climbing upward along the stone wall. Show a natural climbing pose with its feet gripping the stone; keep the entire head clearly visible and away from the text. The chameleon should be visually prominent but leave generous clean negative space on the left for the headline.
+
+Add this exact Russian headline on the left, with correct spelling and punctuation:
+“СЕКРЕТ В ТОМ, ЧТО ЭТО НЕ ДВА ФОТО. ЭТО ОДНА ПАНОРАМА!”
+Body text, smaller dark chocolate-brown sans-serif, left aligned:
+«Нейросеть создает целую сцену,
+
+а мы превращаем её
+в бесшовную карусель»
+
+Use clear line spacing and strong hierarchy. Keep every word fully visible and legible. Do not add any other text, labels, logos, buttons or watermarks.
+
+Premium photorealistic luxury editorial advertising, crisp detailed scales, natural shadows, warm golden-hour lighting, elegant composition.
+Typography: large bold modern sans-serif Cyrillic, deep dark-brown color, strong hierarchy, carefully balanced line breaks, highly legible. Keep all text within safe margins. Do not add any other text, labels, badges, logos, or watermark. Vertical 3:4 composition.</pre>
+</div>
+<details class="translation" id="translation-slide-3"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Создай вертикальный слайд 3:4 для Instagram-карусели в эстетике премиального редакционного дизайна. Используй загруженный референс хамелеона как точный образец персонажа. Максимально точно сохрани его индивидуальность: ту же форму тела, анатомию, пропорции, текстуру кожи, рисунок чешуи, цвета, форму глаз, взгляд и характерный закрученный хвост. Не переделывай и не стилизуй животное.
+
+Сцена: тёплая средиземноморская архитектура из бежевого песчаника, освещённая солнцем каменная стена и парапет, лёгкая архитектурная глубина, мягкие естественные тени, фрагмент голубого неба и слегка размытые кипарисы. Премиальная фотореалистичная рекламная эстетика, изысканная композиция, чёткие реалистичные текстуры.
+
+Композиция: размести хамелеона в нижней правой части кадра. Он карабкается вверх по каменной стене. Поза естественная: лапы цепляются за камень. Голова должна быть полностью видна и не пересекаться с текстом. Хамелеон заметный, но слева оставь достаточно свободного чистого пространства для заголовка.
+
+Добавь слева точный русский заголовок, без ошибок и изменений:
+«СЕКРЕТ В ТОМ, ЧТО ЭТО НЕ ДВА ФОТО. ЭТО ОДНА ПАНОРАМА!»
+
+Основной текст, более мелкий шрифт без засечек тёмно-шоколадного цвета, выравнивание по левому краю:
+«Нейросеть создает целую сцену,
+
+а мы превращаем её
+в бесшовную карусель»
+
+Используй чёткие интервалы между строками и выраженную иерархию текста. Каждое слово должно быть полностью видно и легко читаться. Не добавляй никакого другого текста, подписей, логотипов, кнопок или водяных знаков.
+
+Премиальная фотореалистичная редакционная рекламная фотография, чёткая детализация чешуи, естественные тени, тёплый свет золотого часа, элегантная композиция.
+
+Типографика: крупный жирный современный шрифт с поддержкой кириллицы, глубокий тёмно-коричневый цвет, чёткая иерархия, аккуратные переносы строк, высокая читаемость. Весь текст должен находиться в безопасных отступах. Не добавляй никаких других надписей, плашек, значков, логотипов и водяных знаков. Вертикальная композиция 3:4.</div></details>
+<div class="save-note"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><p>Сохраните результат как «слайд_03». Проверьте надпись, анатомию и узнаваемость хамелеона. Если буквы искажены, повторите тот же самый полный промпт в GPT Image.</p></div>
+<div class="slide-next"><span>Следующий шаг</span><a href="#slide-4">Слайд 4<span aria-hidden="true">→</span></a></div>
+</section>
+<section aria-labelledby="slide-4-title" class="lesson-section" data-section="slide-4" id="slide-4"><div class="section-heading"><p class="eyebrow">Слайд 4 из 8</p><h2 id="slide-4-title">Ещё эффектнее</h2></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно сгенерированное изображение хамелеона.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v14H4zM8 15l2.5-3 2 2 2.5-4 3 5"></path></svg><strong>Текст на изображении</strong></div><p>А МОЖНО СДЕЛАТЬ ЕЩЁ ЭФФЕКТНЕЕ!</p></div>
+<div class="prompt-card" id="prompt-slide-4">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Промпт для копирования</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-slide-4-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-slide-4-text" tabindex="0">Create a vertical 3:4 premium editorial Instagram carousel slide. Use the uploaded chameleon reference as the exact subject reference. Preserve the exact same chameleon identity, anatomy, proportions, colors, scale pattern, skin texture, eyes, and curled tail. No redesign, no cartoon look.
+
+Scene: elegant sunlit Mediterranean sandstone staircase and architectural stone ledges in warm beige and sand tones. Soft directional sunlight creates natural sculptural shadows. A small area of blue sky and softly blurred cypress trees may appear in the background. Premium photorealistic luxury editorial advertising, refined and spacious.
+
+Composition: the chameleon is large and visually striking in the lower-right to lower-center area, positioned on the stone steps. It is climbing across the steps in a believable dynamic pose. Keep the head and curled tail fully readable; do not let the animal overlap the headline. Leave clear negative space in the upper-left area.
+
+Place the exact Russian headline in the upper-left:
+“А МОЖНО СДЕЛАТЬ ЕЩЁ ЭФФЕКТНЕЕ!”
+Body text, smaller dark chocolate-brown sans-serif, left aligned:
+«Оживить видео
+и превратить обычную карусель
+в маленький видеосюжет.»
+
+Use clear line spacing and strong hierarchy. Keep every word fully visible and legible. Do not add any other text, labels, logos, buttons or watermarks.
+
+Premium photorealistic luxury editorial advertising, crisp detailed scales, natural shadows, warm golden-hour lighting, elegant composition.
+Use large bold dark-brown modern Cyrillic typography, clean line breaks and strong contrast against the light stone. Keep the design minimal and premium. No extra text, no logos, no watermark. Vertical 3:4.</pre>
+</div>
+<details class="translation" id="translation-slide-4"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Создай вертикальный слайд 3:4 для Instagram-карусели в эстетике премиального редакционного дизайна. Используй загруженный референс хамелеона как точный образец. Сохрани именно этого хамелеона: его анатомию, пропорции, цвета, рисунок чешуи, текстуру кожи, глаза и закрученный хвост. Не меняй дизайн персонажа, не превращай его в мультяшного.
+
+Сцена: элегантная залитая солнцем средиземноморская лестница из песчаника и архитектурные каменные выступы в тёплых бежевых и песочных оттенках. Направленный солнечный свет создаёт естественные выразительные тени. На фоне может быть небольшой участок голубого неба и слегка размытые кипарисы. Премиальная фотореалистичная рекламная эстетика, изысканная и свободная композиция.
+
+Композиция: хамелеон крупный и выразительный, расположен в нижней правой или нижней центральной части кадра на каменных ступенях. Он карабкается по ступеням в естественной динамичной позе. Голова и закрученный хвост должны хорошо читаться; хамелеон не должен перекрывать заголовок. В верхней левой части оставь чистое свободное пространство.
+
+Размести в верхней левой части точный русский заголовок:
+«А МОЖНО СДЕЛАТЬ ЕЩЁ ЭФФЕКТНЕЕ!»
+Основной текст, более мелкий шрифт без засечек тёмно-шоколадного цвета, выравнивание по левому краю:
+«Оживить видео
+и превратить обычную карусель
+в маленький видеосюжет.»
+
+Используй чёткие интервалы между строками и выраженную иерархию текста. Каждое слово должно быть полностью видно и легко читаться. Не добавляй никакого другого текста, подписей, логотипов, кнопок или водяных знаков.
+
+Премиальная фотореалистичная редакционная рекламная фотография, чёткая детализация чешуи, естественные тени, тёплый свет золотого часа, элегантная композиция.
+Используй крупную жирную современную типографику с поддержкой кириллицы тёмно-коричневого цвета, аккуратные переносы строк и хороший контраст со светлым камнем. Дизайн минималистичный и премиальный. Не добавляй другой текст, логотипы и водяные знаки. Вертикальный формат 3:4.</div></details>
+<div class="save-note"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><p>Сохраните результат как «слайд_04». Проверьте надпись, анатомию и узнаваемость хамелеона. Если буквы искажены, повторите тот же самый полный промпт в GPT Image.</p></div>
+<div class="slide-next"><span>Следующий шаг</span><a href="#slide-5">Слайд 5<span aria-hidden="true">→</span></a></div>
+</section>
+<section aria-labelledby="slide-5-title" class="lesson-section" data-section="slide-5" id="slide-5"><div class="section-heading"><p class="eyebrow">Слайд 5 из 8</p><h2 id="slide-5-title">Не нужно быть дизайнером</h2></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно сгенерированное  изображение хамелеона.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v14H4zM8 15l2.5-3 2 2 2.5-4 3 5"></path></svg><strong>Текст на изображении</strong></div><p>НИ ФОТОГРАФОМ, НИ ДИЗАЙНЕРОМ БЫТЬ НЕ НУЖНО!</p></div>
+<div class="prompt-card" id="prompt-slide-5">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Промпт для копирования</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-slide-5-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-slide-5-text" tabindex="0">Create a vertical 3:4 premium editorial Instagram carousel slide. Use the uploaded chameleon reference as the exact subject reference and preserve its recognizable identity: identical anatomy, proportions, colors, skin texture, scale pattern, eyes, and curled tail. Do not alter the animal's design.
+
+Scene: the same warm Mediterranean architectural world — beige sandstone wall, subtle stone texture, sunlight and soft natural shadows, a hint of blue sky and blurred cypress trees. Keep the visual language consistent with the neighboring carousel slides: photorealistic, premium luxury editorial advertising, uncluttered and elegant.
+
+Composition: place a smaller chameleon in the lower-left area, climbing along the stone wall. It should be clearly visible but leave the right side open for the headline. The chameleon must not touch or overlap the text. Maintain a natural climbing pose and preserve the curled tail.
+
+Place the exact Russian headline on the right:
+“НИ ФОТОГРАФОМ, НИ ДИЗАЙНЕРОМ БЫТЬ НЕ НУЖНО!”
+Body text, smaller dark chocolate-brown sans-serif, left aligned:
+«Покажу, какие нейросети
+использовать, что написать
+в промпте и как получить
+готовые слайды».
+
+Use clear line spacing and strong hierarchy. Keep every word fully visible and legible. Do not add any other text, labels, logos, buttons or watermarks.
+
+Premium photorealistic luxury editorial advertising, crisp detailed scales, natural shadows, warm golden-hour lighting, elegant composition.
+Typography: bold modern Cyrillic sans-serif, deep dark-brown, large and highly legible, with balanced line breaks. Keep generous margins and a clean editorial layout. No additional text, icons, logos, or watermark. Vertical 3:4.</pre>
+</div>
+<details class="translation" id="translation-slide-5"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Создай вертикальный слайд 3:4 для Instagram-карусели в эстетике премиального редакционного дизайна. Используй загруженный референс хамелеона как точный образец и сохрани его узнаваемую индивидуальность: идентичную анатомию, пропорции, цвета, текстуру кожи, рисунок чешуи, глаза и закрученный хвост. Не изменяй внешний вид животного.
+
+Сцена: тот же мир тёплой средиземноморской архитектуры — бежевая стена из песчаника, деликатная фактура камня, солнечный свет и мягкие естественные тени, фрагмент голубого неба и размытые кипарисы. Сохрани визуальный язык соседних слайдов: фотореализм, премиальная luxury editorial-реклама, чистота и элегантность.
+
+Композиция: размести небольшого хамелеона в нижней левой части кадра. Он карабкается по каменной стене. Хамелеон должен быть хорошо различим, но правая часть кадра должна оставаться свободной для заголовка. Животное не должно касаться текста или перекрывать его. Поза естественная, закрученный хвост сохранён.
+
+Размести справа точный русский заголовок:
+«НИ ФОТОГРАФОМ, НИ ДИЗАЙНЕРОМ БЫТЬ НЕ НУЖНО!»
+Основной текст, более мелкий шрифт без засечек тёмно-шоколадного цвета, выравнивание по левому краю:
+«Покажу, какие нейросети
+использовать, что написать
+в промпте и как получить
+готовые слайды».
+
+Используй чёткие интервалы между строками и выраженную иерархию текста. Каждое слово должно быть полностью видно и легко читаться. Не добавляй никакого другого текста, подписей, логотипов, кнопок или водяных знаков.
+
+Премиальная фотореалистичная редакционная рекламная фотография, чёткая детализация чешуи, естественные тени, тёплый свет золотого часа, элегантная композиция.
+
+
+Типографика: жирный современный шрифт без засечек с поддержкой кириллицы, глубокий тёмно-коричневый цвет, крупный и хорошо читаемый текст, сбалансированные переносы строк. Оставь достаточные отступы и чистую редакционную композицию. Не добавляй дополнительные надписи, значки, логотипы и водяные знаки. Вертикальный формат 3:4.</div></details>
+<div class="save-note"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><p>Сохраните результат как «слайд_05». Проверьте надпись, анатомию и узнаваемость хамелеона. Если буквы искажены, повторите тот же самый полный промпт в GPT Image.</p></div>
+<div class="slide-next"><span>Следующий шаг</span><a href="#slide-6">Слайд 6<span aria-hidden="true">→</span></a></div>
+</section>
+<section aria-labelledby="slide-6-title" class="lesson-section" data-section="slide-6" id="slide-6"><div class="section-heading"><p class="eyebrow">Слайд 6 из 8</p><h2 id="slide-6-title">Заставь подписчиков остановиться</h2></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно сгенерированное изображение хамелеона.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v14H4zM8 15l2.5-3 2 2 2.5-4 3 5"></path></svg><strong>Текст на изображении</strong></div><p>Заставь подписчиков остановиться. <br/>Они должны заинтересовать и дать причину листать дальше.</p></div>
+<div class="prompt-card" id="prompt-slide-6">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Промпт для копирования</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-slide-6-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-slide-6-text" tabindex="0">Create a vertical 3:4 Instagram carousel slide. Use the uploaded chameleon photograph as the exact character reference. The chameleon must be IDENTICAL to the reference image: preserve its distinctive head shape, large bulging golden patterned eyes, open mouth with visible pink tongue, colorful spiky orange and yellow crest, intricate turquoise, teal, blue, purple, orange and green scales, realistic four legs with claws, and tightly curled spiral tail. Preserve the original character design, colors, proportions and detailed textures. Do not redesign the chameleon or create a different animal.
+VISUAL STYLE:
+Continue the exact visual style of the first carousel slides. Premium photorealistic editorial advertising, warm sunlit Mediterranean architecture, pale beige limestone, elegant stone steps and paved courtyard, soft natural shadows, clear blue sky and distant cypress trees. Warm cream and sand tones, rich natural sunlight, sophisticated cinematic color grading. Highly realistic textures and luxurious advertising photography.
+CHARACTER POSE AND ACTION — VERY IMPORTANT:
+The chameleon is RUNNING HORIZONTALLY across the LOWER THIRD of the image, moving from LEFT TO RIGHT along the flat stone ground. It is not climbing a wall. It is not standing vertically.
+Show a dynamic running pose: its body stretched horizontally, front legs reaching forward, rear legs pushing off the ground, all four legs anatomically correct and clearly visible. Its head is slightly raised and turned toward the viewer, with its expressive eyes visible and its pink tongue showing. Its distinctive spiral tail trails behind it, clearly visible.
+Use a low side three-quarter camera angle, close to ground level. The chameleon should be large enough to show its detailed scales and recognizable face. Add a subtle sense of movement in the background only. Keep the chameleon sharp and detailed, without motion blur.
+TEXT LAYOUT:
+Keep the UPPER HALF of the image bright, clean and uncluttered for typography.
+Place the headline in the UPPER LEFT area. Use extremely large, heavy, bold geometric sans-serif lettering, dark chocolate brown, matching the exact font weight, proportions and visual style of the uploaded carousel reference. Tight line spacing, strong editorial typography.
+Write this exact Russian headline:
+“ЗАСТАВЬ
+ПОДПИСЧИКОВ
+ОСТАНОВИТЬСЯ!”
+Below the headline, place smaller dark chocolate-brown sans-serif text, left aligned:
+“Необычный визуал вызывает любопытство.
+Хочется узнать, что будет на следующем слайде.
+Создавай карусели, которые интересно листать,
+рассматривать и которыми хочется поделиться.”
+Maintain excellent readability and clear spacing between headline and body text.
+The running chameleon must remain in the lower third and must not overlap or cover any text.
+Create a visually striking, premium, energetic Instagram carousel slide that looks like part of the same campaign as the uploaded reference.
+Do not add any other text, logos, watermarks, labels, buttons or decorative typography. No additional animals. No duplicated chameleon. No wall climbing. No vertical climbing pose.</pre>
+</div>
+<details class="translation" id="translation-slide-6"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Создай вертикальный слайд для карусели Instagram в формате 3:4. Используй загруженную фотографию хамелеона как точный образец персонажа. Хамелеон должен быть ИДЕНТИЧЕН референсу: сохрани характерную форму головы, большие выпуклые золотистые глаза с узором, открытый рот с видимым розовым языком, яркий шипастый оранжево-жёлтый гребень, сложный рисунок бирюзовой, сине-зелёной, синей, фиолетовой, оранжевой и зелёной чешуи, реалистичные четыре лапы с когтями и плотно закрученный спиральный хвост. Сохрани исходный дизайн персонажа, цвета, пропорции и детализированные текстуры. Не переделывай хамелеона и не создавай другое животное.
+ВИЗУАЛЬНЫЙ СТИЛЬ:
+Премиальная фотореалистичная рекламная фотография в редакционном стиле, тёплая залитая солнцем средиземноморская архитектура, светлый бежевый известняк, изящные каменные ступени и мощёный двор, мягкие естественные тени, чистое голубое небо и кипарисы вдали. Тёплые кремовые и песочные оттенки, насыщенный естественный солнечный свет, изысканная кинематографичная цветокоррекция. Очень реалистичные текстуры и эстетика дорогой рекламной фотографии.
+ПОЗА И ДЕЙСТВИЕ ПЕРСОНАЖА — ОЧЕНЬ ВАЖНО:
+Хамелеон БЕЖИТ ГОРИЗОНТАЛЬНО в НИЖНЕЙ ТРЕТИ изображения, двигаясь СЛЕВА НАПРАВО по ровной каменной поверхности. Он не карабкается по стене. Он не стоит вертикально.
+Покажи динамичную позу бега: тело вытянуто горизонтально, передние лапы тянутся вперёд, задние отталкиваются от поверхности. Все четыре лапы должны быть анатомически правильными и хорошо видимыми. Голова немного приподнята и повёрнута к зрителю, выразительные глаза хорошо видны, розовый язык высунут. Характерный спиральный хвост тянется позади и хорошо различим.
+Используй низкий боковой ракурс в три четверти, почти на уровне земли. Хамелеон должен быть достаточно крупным, чтобы хорошо рассмотреть чешую и узнаваемую мордочку. Добавь лёгкое ощущение движения только на заднем плане. Сам хамелеон должен оставаться чётким и детализированным, без размытия движения.
+РАСПОЛОЖЕНИЕ ТЕКСТА:
+Оставь ВЕРХНЮЮ ПОЛОВИНУ изображения светлой, чистой и свободной от лишних объектов для размещения текста.
+Размести заголовок в ВЕРХНЕЙ ЛЕВОЙ части. Используй очень крупный, массивный, жирный геометрический шрифт без засечек тёмно-шоколадного цвета. Толщина букв, пропорции и визуальный стиль должны точно соответствовать загруженному референсу карусели. Компактный межстрочный интервал, выразительная редакционная типографика.
+Напиши точно этот заголовок на русском языке:
+«ЗАСТАВЬ
+ПОДПИСЧИКОВ
+ОСТАНОВИТЬСЯ!»
+Под заголовком размести более мелкий текст тёмно-шоколадного цвета без засечек, выровненный по левому краю:
+«Необычный визуал вызывает любопытство.
+Хочется узнать, что будет на следующем слайде.
+Создавай карусели, которые интересно листать,
+рассматривать и которыми хочется поделиться.»
+Обеспечь отличную читаемость и достаточные интервалы между заголовком и основным текстом.
+Бегущий хамелеон должен оставаться в нижней трети изображения и не перекрывать текст.
+Создай визуально выразительный, премиальный и энергичный слайд Instagram-карусели, который выглядит частью той же рекламной серии, что и загруженный референс.
+Не добавляй никакого другого текста, логотипов, водяных знаков, надписей, кнопок или декоративной типографики. Никаких дополнительных животных. Не дублируй хамелеона. Не показывай карабканье по стене. Не используй вертикальную позу лазания.</div></details>
+<div class="save-note"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><p>Сохраните результат как «слайд_06». Проверьте надпись, анатомию и узнаваемость хамелеона. Если буквы искажены, повторите тот же самый полный промпт в GPT Image.</p></div>
+<div class="slide-next"><span>Следующий шаг</span><a href="#slide-7">Слайд 7<span aria-hidden="true">→</span></a></div>
+</section>
+<section aria-labelledby="slide-7-title" class="lesson-section" data-section="slide-7" id="slide-7"><div class="section-heading"><p class="eyebrow">Слайд 7 из 8</p><h2 id="slide-7-title">Развитие блога и заработок</h2></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно сгенерированное изображение хамелеона.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v14H4zM8 15l2.5-3 2 2 2.5-4 3 5"></path></svg><strong>Текст на изображении</strong></div><p>Хочешь, чтобы твой блог приносил не только лайки, но и ДЕНЬГИ?<br/>Создай визуальный контент, который привлекает подписчиков и растит аккаунт.<br/>И открой для себя возможности заработка в Instagram.</p></div>
+<div class="prompt-card" id="prompt-slide-7">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Промпт для копирования</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-slide-7-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-slide-7-text" tabindex="0">Create a vertical 3:4 Instagram carousel slide. Use only the ONE uploaded chameleon image as the reference. Do not request or use a second reference.
+
+CHARACTER IDENTITY:
+Use the uploaded chameleon photograph as the exact character reference. The chameleon must remain the SAME recognizable character: preserve its distinctive head shape, large golden patterned eyes, open mouth and visible pink tongue, colorful orange and yellow spiky crest, intricate turquoise, teal, blue, purple, orange and green scales, realistic four legs with claws, and tightly curled spiral tail. Preserve its original colors, proportions and detailed textures. Do not redesign the character or create a different animal.
+
+VISUAL STYLE:
+Create a luxurious, cinematic editorial advertising style: warm Mediterranean architecture, pale beige limestone, elegant stone paving and steps, soft golden sunlight, natural shadows, clear blue sky and distant dark green cypress trees. Use warm cream and sand tones, rich but natural color, photorealistic textures and sophisticated cinematic color grading.
+
+NEW POSE AND DIRECTION — VERY IMPORTANT:
+The chameleon is crawling HORIZONTALLY across the LOWER PART of the image, moving from RIGHT TO LEFT. Its head is on the left, facing left and slightly toward the viewer. Its body is stretched horizontally along the bottom of the frame. The front legs reach forward toward the left while the rear legs push off the stone surface. All four legs must be anatomically correct and clearly visible. Its long tightly curled spiral tail trails behind on the RIGHT side. The pose must clearly communicate forward crawling from right to left.
+
+The chameleon is moving along the flat stone ground in the foreground. It is NOT climbing a wall, NOT descending the staircase, NOT moving vertically, and NOT repeating the previous slide's pose. Use a low side three-quarter camera angle close to ground level. Keep the chameleon sharp, detailed and fully recognizable, with no motion blur.
+
+COMPOSITION:
+Place the chameleon across the lower right and lower center of the image, moving toward the lower left. Keep the UPPER LEFT and central-left area clean, bright and uncluttered for typography. The character must not overlap or cover the headline or body text. Maintain a balanced editorial layout.
+
+TEXT — reproduce exactly in Russian, with correct spelling and punctuation:
+Headline, large, heavy, bold geometric sans-serif lettering in dark chocolate brown:
+“Хочешь, чтобы твой блог приносил не только лайки, но и ДЕНЬГИ?”
+
+Body text, smaller dark chocolate-brown sans-serif, left aligned:
+“Создай визуальный контент, который привлекает подписчиков и растит аккаунт.
+
+И открой для себя возможности заработка в Instagram.”
+
+Use clear line spacing and strong hierarchy. Keep every word fully visible and legible. Do not add any other text, labels, logos, buttons or watermarks.
+
+Premium photorealistic luxury editorial advertising, crisp detailed scales, natural shadows, warm golden-hour lighting, elegant composition.</pre>
+</div>
+<details class="translation" id="translation-slide-7"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Создай вертикальный слайд карусели Instagram в пропорции 3:4. Используй только ОДНО загруженное изображение хамелеона как референс. Не запрашивай и не используй второй референс.
+
+ВНЕШНОСТЬ ХАМЕЛЕОНА:
+Используй загруженную фотографию хамелеона как точный референс персонажа. Это должен быть ТОТ ЖЕ узнаваемый хамелеон. Сохрани характерную форму головы, большие золотистые глаза с узором, открытую пасть и видимый розовый язык, яркий оранжево-жёлтый гребень из шипов, сложный рисунок бирюзовой, сине-зелёной, синей, фиолетовой, оранжевой и зелёной чешуи, четыре реалистичные лапы с когтями и плотно закрученный спиралью хвост. Сохрани исходные цвета, пропорции и детализированные текстуры. Не меняй дизайн персонажа и не создавай другое животное.
+
+ВИЗУАЛЬНЫЙ СТИЛЬ:
+Создай роскошную кинематографичную эстетику редакционной рекламной фотографии: тёплая средиземноморская архитектура, светлый бежевый известняк, элегантная каменная мостовая и ступени, мягкий золотистый солнечный свет, естественные тени, чистое голубое небо и далёкие тёмно-зелёные кипарисы. Используй тёплые кремовые и песочные оттенки, насыщенные, но естественные цвета, фотореалистичные текстуры и изысканную кинематографичную цветокоррекцию.
+
+НОВАЯ ПОЗА И НАПРАВЛЕНИЕ — ОЧЕНЬ ВАЖНО:
+Хамелеон ползёт ГОРИЗОНТАЛЬНО по НИЖНЕЙ ЧАСТИ изображения, двигаясь СПРАВА НАЛЕВО. Его голова находится слева, направлена влево и немного в сторону зрителя. Тело вытянуто горизонтально вдоль нижней части кадра. Передние лапы тянутся вперёд влево, задние отталкиваются от каменной поверхности. Все четыре лапы должны быть анатомически правильными и хорошо видимыми. Длинный плотно закрученный спиральный хвост тянется позади, СПРАВА. Поза должна однозначно показывать движение вперёд справа налево.
+
+Хамелеон движется по ровной каменной поверхности на переднем плане. Он НЕ карабкается по стене, НЕ спускается по лестнице, НЕ движется вертикально и НЕ повторяет позу предыдущего слайда. Используй низкий боковой ракурс в три четверти, близкий к уровню земли. Хамелеон должен быть чётким, детализированным и полностью узнаваемым, без размытия движения.
+
+КОМПОЗИЦИЯ:
+Расположи хамелеона вдоль нижней правой и нижней центральной части изображения, направив его движение к нижнему левому краю. Верхняя левая и центральная левая части должны оставаться чистыми, светлыми и свободными для текста. Персонаж не должен перекрывать заголовок или основной текст. Сохрани сбалансированную редакционную композицию.
+
+ТЕКСТ — воспроизведи точно на русском языке, с правильным написанием и пунктуацией:
+Заголовок, крупный, очень жирный геометрический шрифт без засечек, тёмно-шоколадного цвета:
+«Хочешь, чтобы твой блог приносил не только лайки, но и ДЕНЬГИ?»
+
+Основной текст, более мелкий шрифт без засечек тёмно-шоколадного цвета, выравнивание по левому краю:
+«Создай визуальный контент, который привлекает подписчиков и растит аккаунт.
+
+И открой для себя возможности заработка в Instagram.»
+
+Используй чёткие интервалы между строками и выраженную иерархию текста. Каждое слово должно быть полностью видно и легко читаться. Не добавляй никакого другого текста, подписей, логотипов, кнопок или водяных знаков.
+
+Премиальная фотореалистичная редакционная рекламная фотография, чёткая детализация чешуи, естественные тени, тёплый свет золотого часа, элегантная композиция.</div></details>
+<div class="save-note"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><p>Сохраните результат как «слайд_07». Проверьте надпись, анатомию и узнаваемость хамелеона. Если буквы искажены, повторите тот же самый полный промпт в GPT Image.</p></div>
+<div class="slide-next"><span>Следующий шаг</span><a href="#slide-8">Слайд 8<span aria-hidden="true">→</span></a></div>
+</section>
+<section aria-labelledby="slide-8-title" class="lesson-section" data-section="slide-8" id="slide-8"><div class="section-heading"><p class="eyebrow">Слайд 8 из 8</p><h2 id="slide-8-title">Призыв к действию</h2></div>
+<aside class="callout callout--info"><span aria-hidden="true" class="callout__icon">i</span><div><h3>Что загрузить</h3><p>Только одно сгенерированное изображение хамелеона.</p></div></aside>
+<div class="on-image"><div class="on-image__label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v14H4zM8 15l2.5-3 2 2 2.5-4 3 5"></path></svg><strong>Текст на изображении</strong></div><p>ПЕРВЫЙ ШАГ — ЗА ВАМИ!<br/>Переходи в телеграм в шапке профиля</p></div>
+<div class="prompt-card" id="prompt-slide-8">
+<div class="prompt-card__top"><div class="prompt-card__label"><span class="lang-badge">EN</span><div><strong>Промпт для копирования</strong><span>Вставьте целиком в генератор</span></div></div><button aria-label="Скопировать промпт" class="copy-button" data-copy-target="prompt-slide-8-text" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="2" width="11" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"></path></svg><span>Скопировать</span></button></div>
+<pre class="prompt-card__text" id="prompt-slide-8-text" tabindex="0">Create a vertical 3:4 premium editorial Instagram carousel final call-to-action slide. Use the uploaded chameleon reference as the exact subject reference. Preserve the same chameleon identity, anatomy, body proportions, colors, scale pattern, skin texture, eyes, and distinctive curled tail. Do not redesign or stylize it.
+
+Scene: warm Mediterranean beige sandstone architecture, a refined stone wall or parapet, soft sunlight, natural shadows, subtle blue sky and softly blurred cypress trees. Match the same premium photorealistic luxury editorial advertising style and color palette as the previous slides.
+
+Composition: place a large chameleon on the right side of the frame, climbing along the stone architecture. Its head and curled tail must be clearly visible. Keep the left side clean and open for the call to action. The animal must not overlap any text.
+
+Add the following Russian text on the left, exactly as written:
+“ПЕРВЫЙ ШАГ — ЗА ВАМИ!”
+“Переходи в телеграм в шапке профиля”
+
+Make the first line the dominant headline in large bold dark-brown Cyrillic typography. Set the second line smaller but clearly legible, with careful spacing and line breaks. Keep all text inside safe margins. No extra copy, no invented Telegram logo, no additional badges, no watermark. Vertical 3:4.</pre>
+</div>
+<details class="translation" id="translation-slide-8"><summary><span class="translation__summary-text"><span class="lang-badge lang-badge--ru">RU</span><span><strong>Перевод на русский</strong><small>Только для понимания · копировать не нужно</small></span></span><span class="details-action"><span class="closed-label">Показать</span><span class="opened-label">Скрыть</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></span></summary><div class="translation__body">Создай вертикальный финальный слайд 3:4 для Instagram-карусели с призывом к действию в эстетике премиального редакционного дизайна. Используй загруженный референс хамелеона как точный образец. Сохрани того же хамелеона: его индивидуальность, анатомию, пропорции тела, цвета, рисунок чешуи, текстуру кожи, глаза и характерный закрученный хвост. Не переделывай и не стилизуй его.
+
+Сцена: тёплая средиземноморская архитектура из бежевого песчаника, изысканная каменная стена или парапет, мягкий солнечный свет, естественные тени, немного голубого неба и слегка размытые кипарисы. Сохрани ту же премиальную фотореалистичную рекламную эстетику и цветовую палитру, что и на предыдущих слайдах.
+
+Композиция: размести крупного хамелеона в правой части кадра. Он карабкается по каменной архитектуре. Голова и закрученный хвост должны быть хорошо видны. Левая часть кадра остаётся чистой и свободной для призыва к действию. Животное не должно перекрывать текст.
+
+Добавь слева следующий русский текст, точно в указанной формулировке:
+«ПЕРВЫЙ ШАГ — ЗА ВАМИ!»
+«Переходи в телеграм в шапке профиля»
+
+Первая строка — главный заголовок, крупный, жирный, тёмно-коричневый, с поддержкой кириллицы. Вторая строка — меньше, но хорошо читаемая, с аккуратными интервалами и переносами. Весь текст должен находиться в безопасных отступах. Не добавляй другие надписи, выдуманный логотип Telegram, дополнительные плашки и водяные знаки. Вертикальный формат 3:4.</div></details>
+<div class="save-note"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><p>Сохраните результат как «слайд_08». Проверьте надпись, анатомию и узнаваемость хамелеона. Если буквы искажены, повторите тот же самый полный промпт в GPT Image.</p></div>
+<div class="slide-next"><span>Следующий шаг</span><a href="#publish">Публикация в Instagram<span aria-hidden="true">→</span></a></div>
+</section>
+<section aria-labelledby="publish-title" class="lesson-section" data-section="publish" id="publish"><div class="section-heading"><p class="eyebrow">Финальный шаг</p><h2 id="publish-title">Публикация в Instagram</h2><p class="section-lead">Осталось собрать восемь файлов в правильном порядке и проверить предпросмотр.</p></div>
+<ol class="steps-list steps-list--publish">
+<li><span>1</span><p>Подготовьте файлы в таком порядке: 01_left.png, 02_right.png, слайд_03, слайд_04, слайд_05, слайд_06, слайд_07, слайд_08.</p></li>
+<li><span>2</span><p>Откройте Instagram → «+» → публикация → выбор нескольких файлов.</p></li>
+<li><span>3</span><p>Проверьте, что после слайда 1 идёт слайд 2, затем слайды 3–8 без изменения порядка.</p></li>
+<li><span>4</span><p>Убедитесь, что Instagram не кадрирует изображения по-разному и текст полностью виден.</p></li>
+<li><span>5</span><p>Не применяйте отдельный фильтр только к одной половине панорамы.</p></li>
+<li><span>6</span><p>Посмотрите предпросмотр, пролистайте первые два слайда и опубликуйте.</p></li>
+</ol>
+<div aria-label="Порядок файлов" class="file-order"><div><span>01</span><small>left</small></div><div><span>02</span><small>right</small></div><div><span>03</span><small>слайд</small></div><div><span>04</span><small>слайд</small></div><div><span>05</span><small>слайд</small></div><div><span>06</span><small>слайд</small></div><div><span>07</span><small>слайд</small></div><div><span>08</span><small>слайд</small></div></div>
+<div class="final-checklist"><div class="final-checklist__heading"><span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></span><div><p class="mini-eyebrow">Перед публикацией</p><h3>Финальный чек-лист</h3></div></div><p class="checklist-progress"><span id="check-count">0</span> из 5 проверено</p><div class="checklist-items">
+<label class="check-item" for="check-1"><input id="check-1" type="checkbox"/><span class="custom-checkbox"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></span><span>Панорама 3:2 разделена ровно пополам; левая половина стоит первой.</span></label>
+<label class="check-item" for="check-2"><input id="check-2" type="checkbox"/><span class="custom-checkbox"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></span><span>Слайды 3–8 вертикальные, в формате 3:4.</span></label>
+<label class="check-item" for="check-3"><input id="check-3" type="checkbox"/><span class="custom-checkbox"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></span><span>Все надписи совпадают с текстом урока, нет искажённых букв.</span></label>
+<label class="check-item" for="check-4"><input id="check-4" type="checkbox"/><span class="custom-checkbox"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></span><span>Хамелеон остаётся узнаваемым, лапы и хвост не деформированы.</span></label>
+<label class="check-item" for="check-5"><input id="check-5" type="checkbox"/><span class="custom-checkbox"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></span><span>В Instagram загружены все восемь слайдов в правильной последовательности.</span></label>
+</div><div class="checklist-complete" hidden="" id="checklist-complete"><span>✓</span>Всё проверено — можно публиковать!</div></div></section>
+<section aria-labelledby="finish-title" class="lesson-section" data-section="finish" id="finish"><div class="section-heading"><p class="eyebrow">Урок завершён</p><h2 id="finish-title">Вы создали фотокарусель</h2><p class="section-lead">На этом бесплатный урок заканчивается. Никаких скрытых шагов — это полный бесплатный материал.</p></div>
+<div class="completion-banner"><div class="completion-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg></div><div><p>Готово</p><h3>Бесплатный урок закончен</h3></div></div>
+<p class="finish-lead">Вы только что повторили один в один фотокарусель с хамелеоном. Здесь больше нет скрытых шагов: это полный бесплатный материал.</p>
+<div class="paid-card"><div aria-hidden="true" class="paid-card__glow"></div><div class="paid-card__content"><div class="paid-card__top"><span class="paid-badge">Продолжение · видео</span><span class="paid-price">400 <small>₽</small></span></div><h3>Бесшовная видеокарусель<br/>+ свой персонаж с нуля</h3><p>Если хотите продолжение, переходите к платному уроку. Стоимость — всего 400 рублей.</p><p class="paid-intro">В платном уроке вы:</p><ul class="paid-benefits">
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>с нуля создадите первую картинку с другим персонажем и другой ситуацией вместо хамелеона — на сквозном примере красной панды в уютной кофейне;</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>получите идеи капибары на средиземноморской террасе и маленького робота-флориста в цветочной мастерской;</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>соберёте собственную серию из восьми изображений;</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 7 9 18l-5-5"></path></svg><span>оживите каждый слайд в Kling 3.0 по отдельным готовым промптам и соберёте видеокарусель.</span></li>
+</ul><button class="button button--white paid-button" id="paid-button" type="button">Получить продолжение за 400 ₽ <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></button><p class="paid-button-note">Переход в Telegram-бота · оплата и доступ внутри бота</p></div></div>
+<details class="how-paid"><summary><span>Как перейти к платному уроку</span><svg aria-hidden="true" viewbox="0 0 20 20"><path d="m5 7.5 5 5 5-5"></path></svg></summary><div><ol>
+<li>Нажмите кнопку «Получить продолжение за 400 ₽» под этим уроком. Если вы читаете его в Instagram, сначала откройте ссылку в шапке профиля.</li>
+<li>Кнопка откроет Telegram-бота урока. Нажмите «Start» / «Начать».</li>
+<li>В боте выберите «Оплатить 400 ₽» и следуйте его инструкциям.</li>
+<li>После подтверждения оплаты бот выдаст доступ к платному уроку.</li>
+</ol></div></details><aside class="creator-cta"><div><p class="eyebrow">Ваш следующий шаг</p><h3>Превратите идею в свою карусель</h3><p>Откройте генератор изображений и начните с готового промпта из урока.</p></div><a class="button button--primary syntx-link syntx-link" href="https://syntx.ai/welcome/GS0yTd3X" rel="sponsored noopener noreferrer" target="_blank">Открыть SYNTX.AI <span aria-hidden="true">↗</span></a></aside></section>
+<footer class="lesson-footer"><a class="brand brand--footer" href="#overview"><svg aria-hidden="true" class="brand-mark" viewbox="0 0 40 40"><rect fill="currentColor" height="40" rx="12" width="40"></rect><path d="M12 13h16v14H12zM16 13V9m8 4V9M12 18h16" fill="none" stroke="white" stroke-linecap="round" stroke-width="1.7"></path><circle cx="17" cy="22.5" fill="white" r="1.4"></circle><path d="m19.5 25 3-4 3.5 5" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg><span>фотокарусель<span class="brand-dot">.</span></span></a><p>Понятный урок · готовые промпты · ваш результат</p><a class="back-to-top" href="#overview">Наверх <span aria-hidden="true">↑</span></a></footer>
+</div></div></main>
+<dialog aria-label="Увеличенное изображение" class="lightbox" id="lightbox"><button aria-label="Закрыть изображение" class="lightbox-close" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></svg></button><figure><img alt="" id="lightbox-image" src=""/><figcaption id="lightbox-caption"></figcaption></figure><a class="lightbox-download" download="" href="" id="lightbox-download">Скачать изображение <span aria-hidden="true">↓</span></a></dialog>
+<dialog aria-labelledby="paid-dialog-title" class="paid-dialog" id="paid-dialog"><button aria-label="Закрыть окно" class="dialog-close" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></svg></button><div class="paid-dialog__icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.5 9.6 9.6 0 0 1-4-.9L3 20l1.1-4.4A8.3 8.3 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.5 8.4 8.4 0 0 1 9 8.5Z"></path></svg></div><h2 id="paid-dialog-title">Переход к продолжению</h2><p id="paid-dialog-text">Ссылка на Telegram-бота будет добавлена перед публикацией сайта.</p><a class="button button--primary" hidden="" href="#" id="telegram-link" rel="noopener" target="_blank">Открыть Telegram-бота <span aria-hidden="true">↗</span></a><button class="button button--secondary dialog-ok" type="button">Понятно</button></dialog>
+<div aria-live="polite" class="toast" id="toast" role="status"><span class="toast-icon">✓</span><span id="toast-text">Промпт скопирован</span></div>
+<script>
+(() => {
+  // Убираем квадратики быстрого перехода 3–8
+  const slideJump = document.querySelector('.slide-jump');
+  if (slideJump) slideJump.remove();
+
+  // Переносим существующий пример панорамы сразу после её промпта
+  const panoramaPrompt = document.getElementById('prompt-panorama');
+  const panoramaTitle = document.querySelector(
+    '#panorama-check > .example-title'
+  );
+  const panoramaFigure = document.querySelector(
+    '#panorama-check > .panorama-figure'
+  );
+
+  if (panoramaPrompt && panoramaFigure) {
+    const panoramaResult = document.createElement('div');
+    panoramaResult.className = 'prompt-result';
+    panoramaResult.style.margin = '24px 0';
+
+    if (panoramaTitle) {
+      panoramaResult.appendChild(panoramaTitle);
+    }
+
+    panoramaResult.appendChild(panoramaFigure);
+    panoramaPrompt.insertAdjacentElement('afterend', panoramaResult);
+  }
+
+  // Добавляем ожидаемый результат сразу после промптов слайдов 3–8
+  const slides = [
+    [3, 'Слайд 3: Секрет — одна панорама'],
+    [4, 'Слайд 4: Ещё эффектнее'],
+    [5, 'Слайд 5: Без фотографа и дизайнера'],
+    [6, 'Слайд 6: Остановите внимание'],
+    [7, 'Слайд 7: Блог, подписчики и заработок'],
+    [8, 'Слайд 8: Первый шаг — за вами']
+  ];
+
+  slides.forEach(([number, alt]) => {
+    const prompt = document.getElementById(`prompt-slide-${number}`);
+    if (!prompt) return;
+
+    const fileNumber = String(number).padStart(2, '0');
+    const imagePath = `assets/slides/slide-${fileNumber}.webp`;
+    const placeholderPath =
+      `assets/placeholders/slide-${fileNumber}.svg`;
+
+    const result = document.createElement('div');
+    result.className = 'prompt-result';
+    result.style.margin = '24px 0';
+
+    result.innerHTML = `
+      <h3 class="example-title" style="margin:0 0 16px">
+        Вот как должно выглядеть полученное изображение
+      </h3>
+
+      <figure
+        class="lesson-figure prompt-result__figure"
+        style="width:min(100%,420px)"
+      >
+        <button
+          class="image-zoom"
+          type="button"
+          style="width:100%"
+          aria-label="Увеличить изображение: ${alt}"
+          data-lightbox="${imagePath}"
+          data-alt="${alt}"
+          data-download="${imagePath}"
+        >
+          <img
+            src="${imagePath}"
+            alt="${alt}"
+            loading="lazy"
+            width="768"
+            height="1024"
+            style="display:block;width:100%;height:auto"
+          >
+          <span class="zoom-hint">Увеличить</span>
+        </button>
+        <figcaption>Пример готового слайда ${number}.</figcaption>
+      </figure>
+    `;
+
+    // Если готового файла пока нет, показываем существующую заглушку,
+    // а не значок сломанного изображения
+    const image = result.querySelector('img');
+
+    image.addEventListener('error', () => {
+      image.src = placeholderPath;
+
+      const button = image.closest('button');
+      button.dataset.lightbox = placeholderPath;
+      button.dataset.download = placeholderPath;
+    }, { once: true });
+
+    prompt.insertAdjacentElement('afterend', result);
+  });
+})();
+</script>
+<script>
+window.addEventListener('load', () => {
+  const gallery = document.getElementById('gallery');
+  if (!gallery) return;
+
+  // Понятно объясняем, что это пример результата ученика
+  const eyebrow = gallery.querySelector('.section-heading .eyebrow');
+  if (eyebrow) {
+    eyebrow.textContent = 'Пример результата · 8 кадров';
+  }
+
+  const lead = gallery.querySelector('.section-heading .section-lead');
+  if (lead) {
+    lead.textContent =
+      'После выполнения урока у вас должны получиться такие изображения. ' +
+      'Их нужно создать самостоятельно по промптам ниже — здесь они показаны ' +
+      'только как пример. Листайте галерею свайпом или стрелками.';
+  }
+
+  // Убираем формулировку, будто слайды ученика уже готовы
+  const status = gallery.querySelector('#gallery-status');
+  if (status) {
+    status.textContent = 'Пример карусели · 8 слайдов';
+  }
+
+  gallery.querySelectorAll('.slide-state').forEach((state) => {
+    state.textContent = 'Пример · 3:4';
+  });
+
+  // Полностью убираем скачивание
+  gallery.querySelectorAll('.slide-download').forEach((link) => {
+    link.remove();
+  });
+
+  // Убираем значки увеличения
+  gallery.querySelectorAll('.slide-expand').forEach((icon) => {
+    icon.remove();
+  });
+
+  // Превращаем кликабельные превью в обычные изображения:
+  // без увеличения, lightbox и скачивания
+  gallery.querySelectorAll('.slide-preview').forEach((button) => {
+    if (button.tagName !== 'BUTTON') return;
+
+    const preview = document.createElement('div');
+    preview.className = button.className;
+    preview.innerHTML = button.innerHTML;
+    preview.style.cursor = 'default';
+
+    button.replaceWith(preview);
+  });
+});
+</script>
+<script>
+window.addEventListener('load', () => {
+  const slideNames = {
+    1: 'Панорама — левая часть',
+    2: 'Панорама — правая часть',
+    3: 'Секрет — одна панорама',
+    4: 'Ещё эффектнее',
+    5: 'Без фотографа и дизайнера',
+    6: 'Остановите внимание',
+    7: 'Блог, подписчики и заработок',
+    8: 'Первый шаг — за вами'
+  };
+
+  const style = document.createElement('style');
+  style.textContent = `
+    .prompt-result--static {
+      margin: 28px 0;
+    }
+
+    .prompt-result--static .example-title {
+      margin: 0 0 16px;
+    }
+
+    .prompt-result--static img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .prompt-result__split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 760px;
+      margin-top: 18px;
+    }
+
+    @media (max-width: 600px) {
+      .prompt-result__split-grid {
+        gap: 10px;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+
+  function createResult(titleText) {
+    const result = document.createElement('div');
+    result.className = 'prompt-result prompt-result--static';
+
+    const title = document.createElement('h3');
+    title.className = 'example-title';
+    title.textContent = titleText;
+
+    result.appendChild(title);
+    return result;
+  }
+
+  function getImagePaths(number) {
+    const fileNumber = String(number).padStart(2, '0');
+
+    // Если галерея уже нашла реальный файл, используем его адрес
+    const galleryImage = document.querySelector(
+      `#gallery .slide-card[data-slide="${number}"] img`
+    );
+
+    const currentSource = galleryImage
+      ? galleryImage.getAttribute('src')
+      : '';
+
+    const currentIsReal =
+      currentSource && !currentSource.includes('placeholders');
+
+    return [...new Set([
+      ...(currentIsReal ? [currentSource] : []),
+      `assets/slides/slide-${fileNumber}.png`,
+      `assets/slides/slide-${fileNumber}.webp`,
+      `assets/slides/slide-${fileNumber}.jpg`,
+      `assets/slides/slide-${fileNumber}.jpeg`
+    ])];
+  }
+
+  function loadRealSlideImage(image, number) {
+    const paths = getImagePaths(number);
+    let pathIndex = 0;
+
+    const tryNextPath = () => {
+      if (pathIndex >= paths.length) {
+        image.removeEventListener('error', tryNextPath);
+        return;
+      }
+
+      image.src = paths[pathIndex];
+      pathIndex += 1;
+    };
+
+    image.addEventListener('error', tryNextPath);
+    tryNextPath();
+  }
+
+  function createSlideFigure(number, captionText, fullWidth = false) {
+    const figure = document.createElement('figure');
+    figure.className = 'lesson-figure';
+    figure.style.margin = '0';
+    figure.style.width = fullWidth ? '100%' : 'min(100%, 420px)';
+
+    const image = document.createElement('img');
+    image.alt = `Пример слайда ${number}: ${slideNames[number]}`;
+    image.width = 768;
+    image.height = 1024;
+    image.loading = 'lazy';
+
+    const caption = document.createElement('figcaption');
+    caption.textContent = captionText;
+
+    figure.append(image, caption);
+    loadRealSlideImage(image, number);
+
+    return figure;
+  }
+
+  // Пример панорамы сразу после её основного промпта
+  const panoramaPrompt = document.getElementById('prompt-panorama');
+
+  if (panoramaPrompt) {
+    document.querySelectorAll(
+      '#panorama-settings .prompt-result'
+    ).forEach((element) => element.remove());
+
+    const oldTitle = document.querySelector(
+      '#panorama-check > .example-title'
+    );
+    const oldFigure = document.querySelector(
+      '#panorama-check > .panorama-figure'
+    );
+
+    if (oldTitle) oldTitle.remove();
+    if (oldFigure) oldFigure.remove();
+
+    const panoramaResult = createResult(
+      'После этого промпта у вас должна получиться такая панорама'
+    );
+
+    const panoramaFigure = document.createElement('figure');
+    panoramaFigure.className = 'lesson-figure';
+    panoramaFigure.style.margin = '0';
+
+    panoramaFigure.innerHTML = `
+      <img
+        src="assets/panorama-example.webp"
+        alt="Пример готовой панорамы с хамелеоном для слайдов 1 и 2"
+        loading="lazy"
+      >
+      <figcaption>
+        Это пример результата. Создайте свою панораму самостоятельно
+        по промпту выше.
+      </figcaption>
+    `;
+
+    panoramaResult.appendChild(panoramaFigure);
+    panoramaPrompt.insertAdjacentElement('afterend', panoramaResult);
+  }
+
+  // Готовые слайды 3–8 сразу после соответствующих промптов
+  for (let number = 3; number <= 8; number += 1) {
+    const section = document.getElementById(`slide-${number}`);
+    const prompt = document.getElementById(`prompt-slide-${number}`);
+
+    if (!section || !prompt) continue;
+
+    // Удаляем старый блок с заглушкой и кнопкой увеличения
+    section.querySelectorAll('.prompt-result').forEach((element) => {
+      element.remove();
+    });
+
+    const result = createResult(
+      `После этого промпта у вас должен получиться такой слайд ${number}`
+    );
+
+    result.appendChild(
+      createSlideFigure(
+        number,
+        'Это пример результата. Ваш слайд нужно создать самостоятельно по промпту выше.'
+      )
+    );
+
+    // Блок встаёт перед русским переводом
+    prompt.insertAdjacentElement('afterend', result);
+  }
+
+  // Слайды 1 и 2 сразу после запроса на разделение панорамы
+  const splitPrompt = document.getElementById('prompt-split');
+
+  if (splitPrompt) {
+    const oldSplitResult = document.getElementById('split-result-example');
+    if (oldSplitResult) oldSplitResult.remove();
+
+    const splitResult = createResult(
+      'После разделения у вас должны получиться такие слайды 1 и 2'
+    );
+    splitResult.id = 'split-result-example';
+
+    const explanation = document.createElement('p');
+    explanation.className = 'muted';
+    explanation.textContent =
+      'Это два отдельных вертикальных изображения 3:4. ' +
+      'В карусели они должны продолжать друг друга без видимого шва.';
+
+    const grid = document.createElement('div');
+    grid.className = 'prompt-result__split-grid';
+
+    grid.append(
+      createSlideFigure(
+        1,
+        'Слайд 1 — левая половина панорамы.',
+        true
+      ),
+      createSlideFigure(
+        2,
+        'Слайд 2 — правая половина панорамы.',
+        true
+      )
+    );
+
+    splitResult.append(explanation, grid);
+    splitPrompt.insertAdjacentElement('afterend', splitResult);
+  }
+});
+</script>
+<script>
+window.addEventListener('load', () => {
+  const referralUrl = 'https://syntx.ai/welcome/GS0yTd3X';
+  const informationUrl = 'syntx-info.html';
+
+  document.querySelectorAll('a.syntx-link').forEach((link) => {
+    // Восстанавливаем вашу реферальную ссылку во всех местах
+    link.href = referralUrl;
+    link.target = '_blank';
+    link.rel = 'sponsored noopener noreferrer';
+
+    if (link.dataset.syntxInformationAdded === 'true') return;
+    link.dataset.syntxInformationAdded = 'true';
+
+    const informationLink = document.createElement('a');
+    informationLink.className = 'syntx-information-link';
+    informationLink.href = informationUrl;
+    informationLink.textContent =
+      'Информация об агрегаторе нейросетей Syntx AI';
+
+    informationLink.style.cssText = `
+      color:#6250c8;
+      font-size:14px;
+      font-weight:650;
+      line-height:1.45;
+      text-decoration:underline;
+      text-decoration-style:dotted;
+      text-underline-offset:4px;
+    `;
+
+    if (link.closest('li')) {
+      // Внутри инструкции — продолжением предложения
+      link.after(document.createTextNode(' · '), informationLink);
+    } else if (link.classList.contains('tool-card')) {
+      // Под карточками инструментов, на всю ширину сетки
+      informationLink.style.gridColumn = '1 / -1';
+      informationLink.style.margin = '4px 0 0';
+      link.after(informationLink);
+    } else if (link.closest('.creator-cta')) {
+      informationLink.style.flexBasis = '100%';
+      informationLink.style.marginTop = '10px';
+      link.after(informationLink);
+    } else {
+      informationLink.style.display = 'block';
+      informationLink.style.width = 'fit-content';
+      informationLink.style.margin = '8px 0 20px';
+      link.after(informationLink);
+    }
+  });
+});
+</script>
+</body>
+</html>

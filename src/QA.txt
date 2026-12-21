@@ -1,0 +1,20 @@
+{
+  "tested_viewports": [
+    "1440 × 1000",
+    "390 × 844",
+    "320 × 700"
+  ],
+  "horizontal_overflow": false,
+  "javascript_errors": [],
+  "copy_buttons": 10,
+  "russian_translations": 9,
+  "navigation_links": 15,
+  "longest_prompt_copy": "passed",
+  "offline_copy": "passed",
+  "mobile_navigation": "passed",
+  "image_lightbox": "passed",
+  "image_download": "passed",
+  "checklist": "passed",
+  "bot_url": "deliberately empty until author supplies it",
+  "zip_integrity": "passed"
+}

@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Краткая и понятная информация об агрегаторе нейросетей Syntx AI: возможности, нейросети, тарифы и оплата."
+  >
+
+  <title>Информация об агрегаторе нейросетей Syntx AI</title>
+
+  <style>
+    :root {
+      --background: #f6f4fb;
+      --card: #ffffff;
+      --text: #292338;
+      --muted: #6b6378;
+      --accent: #6551c8;
+      --accent-dark: #4e3baa;
+      --border: #e4deef;
+      --soft: #f8f6fc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(
+          circle at 10% 0%,
+          #eee7ff 0,
+          transparent 38%
+        ),
+        var(--background);
+      font:
+        16px/1.65 system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 4px;
+    }
+
+    .hero,
+    .container {
+      width: min(1080px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    .hero {
+      padding: 44px 0 24px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 24px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .label {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--accent-dark);
+      background: rgba(255, 255, 255, 0.72);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h1 {
+      max-width: 850px;
+      margin: 16px 0;
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: clamp(24px, 3vw, 32px);
+      line-height: 1.2;
+    }
+
+    h3 {
+      line-height: 1.35;
+    }
+
+    .hero-description {
+      max-width: 820px;
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .lesson-tip {
+      max-width: 820px;
+      margin: 22px 0;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      background: rgba(255, 255, 255, 0.75);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 20px;
+      border-radius: 12px;
+      color: #ffffff;
+      background: var(--accent);
+      font-weight: 750;
+      text-decoration: none;
+      transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .button:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .button--light {
+      color: var(--accent-dark);
+      background: #ffffff;
+      border: 1px solid var(--border);
+    }
+
+    .button--light:hover {
+      background: var(--soft);
+    }
+
+    .card,
+    details.group {
+      margin: 20px 0;
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: var(--card);
+      box-shadow: 0 12px 35px rgba(52, 36, 90, 0.045);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .navigation a {
+      padding: 8px 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--soft);
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .navigation a:hover {
+      border-color: var(--accent);
+    }
+
+    details.group {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    details.group > summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 22px 24px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 21px;
+      font-weight: 750;
+    }
+
+    details.group > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.group > summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      color: var(--accent);
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    details.group[open] > summary::after {
+      content: "−";
+    }
+
+    details.group > summary:hover {
+      background: var(--soft);
+    }
+
+    .group-content {
+      padding: 0 24px 24px;
+    }
+
+    .group-content > p {
+      margin-top: 0;
+      color: var(--muted);
+    }
+
+    .model-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .model-list li {
+      padding: 15px 16px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: #fcfbfe;
+    }
+
+    .model-list strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    .model-list span {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 18px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 13px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--muted);
+      background: var(--soft);
+      font-size: 14px;
+    }
+
+    td:first-child {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tariff-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-weight: 700;
+    }
+
+    .payment-highlight {
+      margin: 18px 0;
+      padding: 18px;
+      border-radius: 14px;
+      background: #f0ebff;
+      font-size: 18px;
+    }
+
+    .price-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 24px;
+      margin: 18px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .price-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .final-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .disclosure {
+      margin: 24px 0 40px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .hero {
+        padding-top: 28px;
+      }
+
+      .card {
+        padding: 19px;
+      }
+
+      details.group > summary {
+        padding: 18px 19px;
+        font-size: 19px;
+      }
+
+      .group-content {
+        padding: 0 19px 19px;
+      }
+
+      .model-list,
+      .price-list {
+        grid-template-columns: 1fr;
+      }
+
+      .button {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <a class="back" href="index.html#start">
+      ← Вернуться к уроку
+    </a>
+
+    <span class="label">
+      Краткая справка для ученика
+    </span>
+
+    <h1>
+      Информация об агрегаторе нейросетей Syntx AI
+    </h1>
+
+    <p class="hero-description">
+      Syntx AI — это сервис, в котором собраны нейросети для создания
+      текстов, изображений, видео, музыки, голоса и говорящих аватаров.
+      Все инструменты находятся в одном интерфейсе: не нужно отдельно
+      регистрироваться в каждом сервисе.
+    </p>
+
+    <div class="lesson-tip">
+      <strong>Для прохождения этого урока достаточно раздела
+      «Изображения».</strong>
+      Выберите Nano Banana или GPT Image и следуйте инструкции урока.
+      Изучать остальные возможности сервиса сейчас необязательно.
+    </div>
+
+    <a
+      class="button"
+      href="https://syntx.ai/welcome/GS0yTd3X"
+      target="_blank"
+      rel="sponsored noopener noreferrer"
+    >
+      Открыть Syntx AI ↗
+    </a>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>Что можно создавать в Syntx AI</h2>
+
+      <p class="muted">
+        Нажмите на нужный раздел, чтобы посмотреть краткое описание
+        доступных нейросетей. Все подробности скрыты внутри разделов,
+        чтобы не перегружать вас лишней информацией.
+      </p>
+
+      <nav class="navigation" aria-label="Разделы справки">
+        <a href="#text">Тексты</a>
+        <a href="#images">Изображения</a>
+        <a href="#video">Видео</a>
+        <a href="#music">Музыка и голос</a>
+        <a href="#avatars">Аватары</a>
+        <a href="#tariffs">Тарифы</a>
+        <a href="#payment">Оплата и экономия</a>
+      </nav>
+    </section>
+
+
+    <details class="group" id="text">
+      <summary>Тексты, аналитика и работа с документами</summary>
+
+      <div class="group-content">
+        <p>
+          Текстовые нейросети помогают писать и редактировать тексты,
+          искать идеи, анализировать информацию, работать с документами
+          и программным кодом.
+        </p>
+
+        <ul class="model-list">
+          <li>
+            <strong>ChatGPT / GPT</strong>
+            <span>
+              Универсальный помощник для текстов, обучения, идей,
+              объяснений, документов и программирования.
+            </span>
+          </li>
+
+          <li>
+            <strong>Claude</strong>
+            <span>
+              Хорошо работает с длинными текстами и документами,
+              аналитикой, исследованиями и сложными рассуждениями.
+            </span>
+          </li>
+
+          <li>
+            <strong>Gemini</strong>
+            <span>
+              Помогает искать и обобщать информацию, работать
+              с документами, текстами, обучением и кодом.
+            </span>
+          </li>
+
+          <li>
+            <strong>DeepSeek</strong>
+            <span>
+              Подходит для программирования, анализа кода,
+              математических и логических задач.
+            </span>
+          </li>
+
+          <li>
+            <strong>Qwen</strong>
+            <span>
+              Создаёт тексты на разных языках, помогает с анализом
+              данных, документами и редактированием.
+            </span>
+          </li>
+
+          <li>
+            <strong>Grok</strong>
+            <span>
+              Полезен для работы с актуальными темами, трендами,
+              контентом и текущими событиями.
+            </span>
+          </li>
+
+          <li>
+            <strong>Perplexity</strong>
+            <span>
+              Подходит для поиска информации, исследований,
+              проверки фактов и ответов со ссылками на источники.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </details>
+
+
+    <details class="group" id="images">
+      <summary>Создание и редактирование изображений</summary>
+
+      <div class="group-content">
+        <p>
+          Эти инструменты создают изображения по текстовому описанию,
+          редактируют фотографии, работают с референсами и добавляют
+          текст на картинки.
+        </p>
+
+        <ul class="model-list">
+          <li>
+            <strong>Nano Banana</strong>
+            <span>
+              Создаёт и редактирует изображения по референсу.
+              Именно эту модель можно использовать в нашем уроке.
+            </span>
+          </li>
+
+          <li>
+            <strong>Nano Banana Pro и Nano Banana 2</strong>
+            <span>
+              Более продвинутые версии для качественных генераций,
+              сложного редактирования и работы с референсами.
+            </span>
+          </li>
+
+          <li>
+            <strong>GPT Image</strong>
+            <span>
+              Создаёт и редактирует изображения, иллюстрации
+              и картинки с надписями. Также подходит для урока.
+            </span>
+          </li>
+
+          <li>
+            <strong>Midjourney</strong>
+            <span>
+              Популярен для выразительных, художественных
+              и стилистически сильных изображений.
+            </span>
+          </li>
+
+          <li>
+            <strong>Ideogram</strong>
+            <span>
+              Особенно полезен для изображений с надписями,
+              логотипами, афишами и графическими композициями.
+            </span>
+          </li>
+
+          <li>
+            <strong>FLUX</strong>
+            <span>
+              Подходит для фотореалистичных изображений,
+              генерации по описанию и редактирования по контексту.
+            </span>
+          </li>
+
+          <li>
+            <strong>Seedream</strong>
+            <span>
+              Помогает создавать и редактировать изображения,
+              а также делать серии картинок в едином стиле.
+            </span>
+          </li>
+
+          <li>
+            <strong>Grok Imagine</strong>
+            <span>
+              Создаёт реалистичные и стилизованные изображения,
+              следуя текстовому описанию и референсам.
+            </span>
+          </li>
+
+          <li>
+            <strong>Recraft</strong>
+            <span>
+              Подходит для иллюстраций, иконок, логотипов,
+              векторной графики и дизайна с текстом.
+            </span>
+          </li>
+
+          <li>
+            <strong>Luma Image</strong>
+            <span>
+              Работает с несколькими референсами: стилем,
+              персонажем, композицией, светом и цветами.
+            </span>
+          </li>
+
+          <li>
+            <strong>Wan Image</strong>
+            <span>
+              Дополнительная модель для создания
+              и обработки изображений.
+            </span>
+          </li>
+
+          <li>
+            <strong>Runway Frames</strong>
+            <span>
+              Инструмент для работы с визуальными сценами
+              и кадрами в экосистеме Runway.
+            </span>
+          </li>
+
+          <li>
+            <strong>Editor</strong>
+            <span>
+              Позволяет точечно редактировать загруженные
+              изображения и изменять отдельные детали.
+            </span>
+          </li>
+
+          <li>
+            <strong>Clarity Upscaler</strong>
+            <span>
+              Увеличивает изображения, повышает резкость
+              и улучшает детализацию.
+            </span>
+          </li>
+
+          <li>
+            <strong>Face Swap</strong>
+            <span>
+              Переносит лицо с одного изображения на другое,
+              сохраняя освещение и выражение.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </details>
+
+
+    <details class="group" id="video">
+      <summary>Создание и обработка видео</summary>
+
+      <div class="group-content">
+        <p>
+          Видеонейросети создают ролики по тексту или изображению,
+          оживляют картинки, анимируют персонажей и редактируют сцены.
+        </p>
+
+        <ul class="model-list">
+          <li>
+            <strong>Kling</strong>
+            <span>
+              Создаёт видео по тексту и изображениям.
+              Подходит для плавного движения и оживления слайдов.
+            </span>
+          </li>
+
+          <li>
+            <strong>Veo</strong>
+            <span>
+              Создаёт реалистичные видео со связным движением
+              и может добавлять речь, музыку и звуковые эффекты.
+            </span>
+          </li>
+
+          <li>
+            <strong>Seedance</strong>
+            <span>
+              Подходит для многосценных роликов, выразительной
+              анимации и работы с разными референсами.
+            </span>
+          </li>
+
+          <li>
+            <strong>Grok Imagine</strong>
+            <span>
+              Создаёт короткие динамичные видео с движением
+              камеры и звуком.
+            </span>
+          </li>
+
+          <li>
+            <strong>Runway</strong>
+            <span>
+              Генерирует и редактирует видео, оживляет изображения
+              и позволяет управлять кадрами и стилизацией.
+            </span>
+          </li>
+
+          <li>
+            <strong>Hailuo MiniMax</strong>
+            <span>
+              Создаёт видео с движением камеры, анимацией объектов
+              и переходами между сценами.
+            </span>
+          </li>
+
+          <li>
+            <strong>Pika</strong>
+            <span>
+              Оживляет изображения, изменяет окружение,
+              добавляет или заменяет объекты в видео.
+            </span>
+          </li>
+
+          <li>
+            <strong>Luma Dream Machine</strong>
+            <span>
+              Хорошо передаёт движение, освещение,
+              атмосферу и общую стилистику сцены.
+            </span>
+          </li>
+
+          <li>
+            <strong>SORA</strong>
+            <span>
+              Создаёт детализированные реалистичные сцены
+              для историй и кинематографических роликов.
+            </span>
+          </li>
+
+          <li>
+            <strong>Wan</strong>
+            <span>
+              Генерирует видео по тексту и референсам
+              с разными настройками длительности и качества.
+            </span>
+          </li>
+
+          <li>
+            <strong>Higgsfield</strong>
+            <span>
+              Подходит для кинематографических сцен,
+              рекламы и контроля движения камеры.
+            </span>
+          </li>
+
+          <li>
+            <strong>HappyHorse</strong>
+            <span>
+              Создаёт и редактирует видео с правдоподобным
+              движением и синхронизированным звуком.
+            </span>
+          </li>
+
+          <li>
+            <strong>Beeble SwitchX</strong>
+            <span>
+              Изменяет окружение, освещение и детали сцены,
+              сохраняя персонажей и их движения.
+            </span>
+          </li>
+
+          <li>
+            <strong>Topaz AI</strong>
+            <span>
+              Улучшает готовое видео: повышает детализацию,
+              разрешение и плавность движения.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </details>
+
+
+    <details class="group" id="music">
+      <summary>Музыка, голос и звуковые эффекты</summary>
+
+      <div class="group-content">
+        <p>
+          В этом разделе можно создавать песни и инструментальную музыку,
+          озвучивать тексты, работать с голосом и добавлять звуки к видео.
+        </p>
+
+        <ul class="model-list">
+          <li>
+            <strong>Suno</strong>
+            <span>
+              Создаёт песни с вокалом и инструментальные композиции
+              по текстовому описанию.
+            </span>
+          </li>
+
+          <li>
+            <strong>ElevenLabs Music</strong>
+            <span>
+              Создаёт музыку с настройкой жанра, настроения,
+              вокала и инструментов.
+            </span>
+          </li>
+
+          <li>
+            <strong>ElevenLabs Voice</strong>
+            <span>
+              Озвучивает текст разными голосами
+              и преобразует уже записанную речь.
+            </span>
+          </li>
+
+          <li>
+            <strong>Voice Cloning</strong>
+            <span>
+              Создаёт цифровую копию голоса
+              и генерирует речь с его помощью.
+            </span>
+          </li>
+
+          <li>
+            <strong>Audio to Text</strong>
+            <span>
+              Расшифровывает речь из аудиозаписи
+              и превращает её в текст.
+            </span>
+          </li>
+
+          <li>
+            <strong>Sound Generator</strong>
+            <span>
+              Создаёт звуковые эффекты по описанию
+              с выбором нужной длительности.
+            </span>
+          </li>
+
+          <li>
+            <strong>Video to Audio</strong>
+            <span>
+              Подбирает и создаёт звуковые эффекты,
+              синхронизированные с загруженным видео.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </details>
+
+
+    <details class="group" id="avatars">
+      <summary>Создание говорящих аватаров</summary>
+
+      <div class="group-content">
+        <p>
+          Эти инструменты оживляют фотографии и персонажей,
+          синхронизируют речь с движением губ и добавляют мимику.
+        </p>
+
+        <ul class="model-list">
+          <li>
+            <strong>HeyGen</strong>
+            <span>
+              Создаёт говорящего аватара из изображения и аудио,
+              добавляя мимику и синхронизацию речи.
+            </span>
+          </li>
+
+          <li>
+            <strong>D-ID Avatars</strong>
+            <span>
+              Создаёт говорящего персонажа из фотографии,
+              текста или аудиозаписи.
+            </span>
+          </li>
+
+          <li>
+            <strong>Hedra</strong>
+            <span>
+              Оживляет изображение под аудио: добавляет речь,
+              движения головы и мимику.
+            </span>
+          </li>
+
+          <li>
+            <strong>Higgsfield Speak</strong>
+            <span>
+              Создаёт говорящего аватара из изображения
+              и синхронизирует движение губ с речью.
+            </span>
+          </li>
+
+          <li>
+            <strong>LipSync</strong>
+            <span>
+              Синхронизирует губы в готовом видео
+              с новой аудиодорожкой. Подходит для дубляжа.
+            </span>
+          </li>
+
+          <li>
+            <strong>Runway Act-Two</strong>
+            <span>
+              Переносит речь, мимику и движения с видео
+              на выбранного персонажа.
+            </span>
+          </li>
+
+          <li>
+            <strong>Face Swap</strong>
+            <span>
+              Заменяет лицо на изображении с сохранением
+              естественных черт и освещения.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </details>
+
+
+    <section class="card" id="tariffs">
+      <h2>Тарифы Syntx AI</h2>
+
+      <p class="muted">
+        Ниже указаны основные тарифы при помесячной оплате.
+        Для начала можно бесплатно познакомиться с сервисом.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Тариф</th>
+              <th>Стоимость</th>
+              <th>Для кого</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Free</td>
+              <td>Бесплатно</td>
+              <td>Чтобы познакомиться с сервисом и попробовать его возможности.</td>
+            </tr>
+
+            <tr>
+              <td>Basic</td>
+              <td>8,90 € в месяц</td>
+              <td>Для базового использования нейросетей.</td>
+            </tr>
+
+            <tr>
+              <td>Pro</td>
+              <td>16,90 € в месяц</td>
+              <td>Для более регулярной работы и расширенных лимитов.</td>
+            </tr>
+
+            <tr>
+              <td>VIP</td>
+              <td>39,90 € в месяц</td>
+              <td>Для активного использования разных инструментов.</td>
+            </tr>
+
+            <tr>
+              <td>Elite</td>
+              <td>59,90 € в месяц</td>
+              <td>Для большого объёма работы и расширенного набора моделей.</td>
+            </tr>
+
+            <tr>
+              <td>Ultra Elite</td>
+              <td>119 € в месяц</td>
+              <td>Максимальный опубликованный набор возможностей.</td>
+            </tr>
+
+            <tr>
+              <td>Enterprise</td>
+              <td>Индивидуально</td>
+              <td>Для компаний и корпоративных задач.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="small">
+        При годовой оплате стоимость месяца ниже.
+        Состав тарифов и доступные модели могут обновляться.
+      </p>
+
+      <a
+        class="tariff-link"
+        href="https://syntx.ai/welcome/GS0yTd3X"
+        target="_blank"
+        rel="sponsored noopener noreferrer"
+      >
+        Смотреть актуальные тарифы и их подробное наполнение ↗
+      </a>
+    </section>
+
+
+    <section class="card" id="payment">
+      <h2>Оплата и возможная экономия</h2>
+
+      <div class="payment-highlight">
+        <strong>Оплатить агрегатор можно российской картой.</strong>
+      </div>
+
+      <p>
+        Все перечисленные здесь зарубежные сервисы собраны в одном
+        агрегаторе. Не нужно отдельно регистрироваться и оформлять
+        оплату на каждом зарубежном сайте.
+      </p>
+
+      <p>
+        <strong>Агрегатор может быть экономнее</strong>, если вам
+        периодически нужны разные инструменты и нет необходимости
+        покупать полноценную подписку на каждый из них.
+      </p>
+
+      <h3>Примеры стоимости отдельных подписок</h3>
+
+      <p class="muted">
+        Примерные цены в месяц, в зависимости от выбранного тарифа:
+      </p>
+
+      <ul class="price-list">
+        <li>
+          <strong>ChatGPT:</strong> от 20 до 100 $
+        </li>
+
+        <li>
+          <strong>Google Gemini:</strong> от 4,99 до 19,99 $
+        </li>
+
+        <li>
+          <strong>Claude:</strong> от 20 до 100 $
+        </li>
+
+        <li>
+          <strong>Midjourney:</strong> от 10 до 120 $
+        </li>
+
+        <li>
+          <strong>Kling AI:</strong> от 10 до 37 $
+        </li>
+
+        <li>
+          <strong>Runway:</strong> от 15 до 95 $
+        </li>
+
+        <li>
+          <strong>ElevenLabs:</strong> от 6 до 99 $
+        </li>
+
+        <li>
+          <strong>Suno:</strong> от 10 до 120 $
+        </li>
+      </ul>
+
+      <p class="small">
+        Это ориентировочные примеры стоимости. Цены и содержание
+        тарифов у сервисов могут меняться.
+      </p>
+    </section>
+
+
+    <section class="card">
+      <h2>Возвращаемся к созданию карусели</h2>
+
+      <p class="muted">
+        Для урока вам не нужно разбираться во всех перечисленных
+        нейросетях. Откройте в Syntx AI раздел «Изображения»,
+        выберите Nano Banana или GPT Image и вернитесь к готовому
+        промпту в уроке.
+      </p>
+
+      <div class="final-actions">
+        <a class="button" href="index.html#panorama">
+          Вернуться к уроку →
+        </a>
+
+        <a
+          class="button button--light"
+          href="https://syntx.ai/welcome/GS0yTd3X"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+        >
+          Открыть Syntx AI ↗
+        </a>
+      </div>
+    </section>
+
+    <p class="disclosure">
+      Ссылки на Syntx AI на этой странице являются партнёрскими.
+    </p>
+  </main>
+
+  <script>
+    // Раскрываем раздел, если на него перешли по внутренней ссылке
+    function openSectionFromHash() {
+      if (!window.location.hash) return;
+
+      const section = document.querySelector(window.location.hash);
+
+      if (section && section.tagName === 'DETAILS') {
+        section.open = true;
+      }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const target = document.querySelector(
+          link.getAttribute('href')
+        );
+
+        if (target && target.tagName === 'DETAILS') {
+          target.open = true;
+        }
+      });
+    });
+
+    openSectionFromHash();
+  </script>
+</body>
+</html>

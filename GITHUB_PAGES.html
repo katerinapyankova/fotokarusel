@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как опубликовать урок на GitHub Pages</title>
+<style>
+:root{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#292239;background:#f2eef9}*{box-sizing:border-box}body{margin:0;padding:50px 22px;background:radial-gradient(circle at 10% 0,#f4d9eb66,transparent 35%),radial-gradient(circle at 100% 40%,#c9eee366,transparent 35%)}main{max-width:860px;margin:auto}.hero,section{border:1px solid #fff;background:#ffffffb5;backdrop-filter:blur(18px);border-radius:25px;padding:30px;margin-bottom:22px;box-shadow:0 18px 45px #49306412}.hero{background:linear-gradient(135deg,#251b3d,#4a3265 60%,#256369);color:#fff}.hero h1{line-height:1.15;margin:8px 0 16px;font-size:clamp(2rem,5vw,3.2rem)}.hero p{color:#ddd0eb}.label{text-transform:uppercase;letter-spacing:.12em;color:#8de0d0;font-size:.75rem;font-weight:700}h2{margin-top:0;line-height:1.25}h3{margin-bottom:6px}ol,ul{padding-left:22px}li+li{margin-top:9px}code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}code{color:#70489c;background:#ece3f5;border-radius:5px;padding:2px 5px}pre{padding:20px;overflow:auto;background:#211a31;color:#e7def5;border-radius:15px;line-height:1.55;font-size:14px}.note{padding:15px 18px;border-radius:13px;background:linear-gradient(110deg,#f2e2f5,#e1f3ed);border:1px solid #fff}.warning{background:#fff0df;border-color:#ffdbb8}.files{display:grid;grid-template-columns:1fr 1fr;gap:10px}.file{padding:10px 12px;background:#ffffff90;border:1px solid #e3d7ef;border-radius:10px;font-size:14px}a{color:#7149a2;text-decoration-thickness:2px;text-underline-offset:4px}a:hover{color:#16766e}.button{display:inline-block;padding:11px 18px;border-radius:999px;background:linear-gradient(110deg,#9862b7,#4f9293);color:#fff;text-decoration:none;font-weight:650}.button:hover{color:#fff;transform:translateY(-2px)}.small{color:#776b87;font-size:14px}footer{text-align:center;color:#7c6e8c;font-size:14px;padding:20px}@media(max-width:600px){body{padding:20px 12px}.hero,section{padding:22px}.files{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header class="hero"><div class="label">Простая публикация · без программирования</div><h1>Ваш урок на GitHub Pages</h1><p>Загрузите содержимое распакованной папки <strong>fotokarusel-chameleon</strong>. Ниже — правильная структура и порядок действий.</p></header>
+<section><h2>1. Что должно получиться в репозитории</h2><p>После загрузки <strong>index.html должен лежать в самом верхнем уровне</strong> — рядом с папкой assets и файлами CSS/JS.</p><pre>КОРЕНЬ РЕПОЗИТОРИЯ
+├── index.html
+├── styles.css
+├── chameleon.css
+├── script.js
+├── enhancements.js
+├── README.txt
+├── GITHUB_PAGES.html
+├── .nojekyll
+└── assets/
+    ├── slides/
+    │   ├── slide-01.webp   ✓ готов
+    │   ├── slide-02.webp   ✓ готов
+    │   ├── slide-03.png    ← ваш файл
+    │   ├── slide-04.jpg    ← ваш файл
+    │   └── … до slide-08
+    ├── placeholders/
+    └── остальные изображения урока</pre><p class="note warning"><strong>Частая ошибка:</strong> не загружайте только index.html. Без папки assets, styles.css и двух JavaScript-файлов пропадут изображения, оформление и галерея. Не загружайте ZIP вместо распакованных файлов.</p></section>
+<section><h2>2. Добавьте ваши слайды</h2><p>Поместите готовые вертикальные изображения в папку <code>assets/slides/</code>. Имя состоит из номера с двумя цифрами.</p><div class="files"><div class="file"><code>slide-03.webp</code></div><div class="file"><code>slide-04.webp</code></div><div class="file"><code>slide-05.webp</code></div><div class="file"><code>slide-06.webp</code></div><div class="file"><code>slide-07.webp</code></div><div class="file"><code>slide-08.webp</code></div></div><p>Можно использовать <strong>WebP, PNG, JPG или JPEG</strong> без изменения HTML. Например, <code>slide-03.png</code> или <code>slide-04.jpg</code>. Рекомендуемый размер — 1080 × 1440 px (3:4).</p><p class="note">Сейчас подключены два реальных слайда из исходной панорамы. Для остальных шести стоят явно обозначенные пустые места. Когда вы добавите файлы, сайт подхватит их автоматически, а авторская подсказка исчезнет.</p></section>
+<section><h2>3. Создайте и загрузите репозиторий</h2><ol><li>Войдите в GitHub и нажмите <strong>New repository</strong>.</li><li>Задайте имя, например <code>fotokarusel</code>, выберите <strong>Public</strong>.</li><li>Создайте репозиторий и выберите <strong>uploading an existing file</strong> либо вкладку <strong>Add file → Upload files</strong>.</li><li>Откройте распакованную папку на компьютере и загрузите <strong>её содержимое</strong>: все файлы и assets.</li><li>Если интерфейс не позволяет перетащить папку, сначала загрузите корневые файлы, затем через <strong>Add file → Upload files</strong> добавьте содержимое assets в соответствующие папки. Можно также использовать GitHub Desktop — он сохраняет структуру автоматически.</li><li>Проверьте наличие <code>index.html</code> в корне и нажмите <strong>Commit changes</strong>.</li></ol><p class="small">Файл .nojekyll может быть скрыт операционной системой. Это служебный пустой файл; если он не загрузился, для такого простого сайта можно создать его на GitHub через Add file → Create new file.</p></section>
+<section><h2>4. Включите Pages</h2><ol><li>Откройте <strong>Settings → Pages</strong> в репозитории.</li><li>В разделе <strong>Build and deployment</strong> выберите <strong>Source: Deploy from a branch</strong>.</li><li>Выберите ветку <strong>main</strong>, папку <strong>/ (root)</strong> и нажмите <strong>Save</strong>.</li><li>Подождите завершения публикации. Статус можно посмотреть во вкладке <strong>Actions</strong>.</li><li>Откройте адрес вида <code>https://ВАШ_ЛОГИН.github.io/fotokarusel/</code>.</li></ol><p class="note">GitHub Pages различает регистр: <code>slide-03.png</code> и <code>Slide-03.PNG</code> — не одно и то же. Используйте точные имена из этой инструкции.</p></section>
+<section><h2>5. Проверка после публикации</h2><ul><li>Открываются оба готовых слайда и скачиваются WebP-файлы.</li><li>Добавленные слайды 3–8 заменили пустые места.</li><li>Нажатие на любую подпись SYNTX.AI ведёт по вашей реферальной ссылке.</li><li>Стрелки и свайп галереи работают на телефоне.</li><li>Кнопки «Скопировать» переносят промпты целиком.</li><li>После обновления файлов дождитесь нового deploy; при необходимости откройте сайт в приватном окне, чтобы исключить старый кеш.</li></ul><p><a class="button" href="index.html">Вернуться к уроку ↗</a></p></section>
+<footer>Подробности также сохранены в README.txt. Внешние библиотеки и сборка не требуются.</footer>
+</main></body></html>

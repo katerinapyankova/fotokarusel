@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1024" viewBox="0 0 768 1024">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#242044"/><stop offset=".45" stop-color="#55457d"/><stop offset="1" stop-color="#176f73"/></linearGradient><radialGradient id="r"><stop stop-color="#d6a5ff" stop-opacity=".65"/><stop offset="1" stop-color="#d6a5ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="768" height="1024" rx="28" fill="url(#g)"/><circle cx="640" cy="190" r="300" fill="url(#r)"/><circle cx="80" cy="850" r="330" fill="url(#r)" opacity=".5"/>
+<rect x="38" y="38" width="692" height="948" rx="32" fill="none" stroke="#fff" stroke-opacity=".24" stroke-dasharray="9 13"/>
+<text x="384" y="410" text-anchor="middle" fill="#fff" fill-opacity=".22" font-family="Arial,sans-serif" font-size="210" font-weight="700">04</text>
+<text x="384" y="540" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="700">МЕСТО ДЛЯ ВАШЕГО СЛАЙДА</text>
+<text x="384" y="592" text-anchor="middle" fill="#fff" fill-opacity=".72" font-family="monospace" font-size="23">slide-04.webp</text>
+<text x="384" y="650" text-anchor="middle" fill="#fff" fill-opacity=".56" font-family="Arial,sans-serif" font-size="21">768 × 1024 или другой формат 3:4</text></svg>
