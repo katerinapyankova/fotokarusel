@@ -2,7 +2,7 @@
   'use strict';
 
   // Ссылка на Telegram-бота, который принимает оплату
-  const TELEGRAM_BOT_URL = 'https://t.me/trendneurobot';
+  const TELEGRAM_BOT_URL = 'https://t.me/byelesson_bot';
 
   const reduceMotion = window.matchMedia(
     '(prefers-reduced-motion: reduce)'
@@ -283,7 +283,7 @@
       if (paidDialogText) {
         paidDialogText.textContent =
           'Не удалось открыть Telegram-бота. ' +
-          'Попробуйте найти его в Telegram: @trendneurobot';
+          'Попробуйте найти его в Telegram: @byelesson_bot';
       }
 
       if (paidDialog) {
