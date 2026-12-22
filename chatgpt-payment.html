@@ -8,16 +8,20 @@
     content="width=device-width, initial-scale=1"
   >
 
-  <title>Как оплатить нейросети из России — Midjourney, ChatGPT и другие</title>
+  <title>Как оплатить нейросети из России — ChatGPT, Midjourney и другие</title>
 
   <meta
     name="description"
-    content="Способы оплаты зарубежных нейросетей из России: посредники, Ozon Bank, зарубежная виртуальная карта. Ограничения и меры предосторожности."
+    content="Способы оплаты зарубежных нейросетей из России: Ozon Bank и зарубежная виртуальная карта. Ограничения и меры предосторожности."
   >
 
   <style>
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -55,6 +59,10 @@
       margin-bottom: 24px;
       font-weight: 700;
       text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
     }
 
     .hero,
@@ -121,11 +129,16 @@
       margin-bottom: 20px;
     }
 
+    .method--featured {
+      border: 2px solid #cfc2ef;
+      box-shadow: 0 12px 35px rgba(81, 58, 169, 0.08);
+    }
+
     .method__head {
       display: flex;
       align-items: center;
       gap: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .method__num {
@@ -141,6 +154,17 @@
       font-weight: 800;
     }
 
+    .recommended {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      color: #4e39a6;
+      background: #eee9ff;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
     .method ol,
     .method ul {
       padding-left: 22px;
@@ -150,30 +174,6 @@
       margin-top: 9px;
     }
 
-    .link-list {
-      margin: 16px 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .link-list li + li {
-      margin-top: 10px;
-    }
-
-    .link-list a {
-      display: inline-block;
-      padding: 9px 15px;
-      border: 1px solid #e1d9f2;
-      border-radius: 11px;
-      background: #f8f5ff;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .link-list a:hover {
-      background: #ece5ff;
-    }
-
     .fine-print {
       margin-bottom: 0;
       color: #696374;
@@ -181,7 +181,8 @@
     }
 
     .card-action {
-      margin-top: 18px;
+      margin-top: 22px;
+      margin-bottom: 20px;
     }
 
     .button {
@@ -196,15 +197,47 @@
       font-weight: 700;
       text-align: center;
       text-decoration: none;
+      transition:
+        background 0.2s ease,
+        transform 0.2s ease;
     }
 
     .button:hover {
       color: #ffffff;
       background: #4e39a6;
+      transform: translateY(-1px);
     }
 
     .button--wide {
       width: 100%;
+    }
+
+    .service-links {
+      display: grid;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .service-link {
+      display: block;
+      padding: 16px 18px;
+      border: 1px solid #e1d9f2;
+      border-radius: 13px;
+      color: #4e39a6;
+      background: #f8f5ff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .service-link:hover {
+      background: #ece5ff;
+    }
+
+    .service-link small {
+      display: block;
+      margin-top: 4px;
+      color: #696374;
+      font-weight: 400;
     }
 
     .warning {
@@ -222,16 +255,16 @@
       margin-top: 11px;
     }
 
-    .warning li:last-child {
-      margin-bottom: 0;
-    }
-
     .sources {
       font-size: 14px;
     }
 
     .sources li + li {
       margin-top: 8px;
+    }
+
+    .footer-back {
+      margin: 28px 0 0;
     }
 
     @media (max-width: 680px) {
@@ -248,8 +281,12 @@
         border-radius: 18px;
       }
 
-      .button--wide {
+      .button {
         width: 100%;
+      }
+
+      .method__head {
+        align-items: flex-start;
       }
     }
   </style>
@@ -265,9 +302,9 @@
       <h1>Как оплатить нейросети из России</h1>
 
       <p class="lead">
-        Midjourney, ChatGPT и другие сервисы. Ниже — три способа
-        оплаты и важные предупреждения, которые нужно прочитать
-        до покупки.
+        ChatGPT, Midjourney и другие зарубежные сервисы.
+        Ниже — варианты оплаты и важные предупреждения,
+        которые нужно прочитать до покупки.
       </p>
 
       <a
@@ -284,108 +321,73 @@
       <h2>Сначала главное</h2>
 
       <p>
-        OpenAI указывает, что для покупки необходимы поддерживаемый
-        регион и карта банка поддерживаемого региона. Россия
-        отсутствует в опубликованном списке поддерживаемых стран,
-        поэтому прямая оплата картой российского банка может
-        не пройти.
+        Прямая оплата зарубежных сервисов картой российского банка
+        может быть недоступна. Например, OpenAI указывает, что для
+        покупки необходимы поддерживаемый регион и карта банка
+        поддерживаемого региона.
       </p>
 
       <p>
-        Все способы ниже — сторонние. Они не являются официальными
-        способами оплаты сервисов и не отменяют их региональные
-        правила. Для самого урока платная подписка заранее
-        не требуется — сначала проверьте бесплатные возможности.
+        Способы ниже связаны со сторонними сервисами и не являются
+        официальными способами оплаты OpenAI или Midjourney.
+        Они не отменяют региональные правила сервисов и не дают
+        стопроцентной гарантии успешной оплаты.
+      </p>
+
+      <p>
+        Для прохождения урока платная подписка заранее не требуется.
+        Сначала проверьте бесплатные возможности нужного сервиса.
       </p>
     </aside>
 
-    <h2 class="section-title">Три способа оплаты</h2>
+    <h2 class="section-title">Способы оплаты</h2>
 
-    <article class="method">
+    <!-- Способ 1: Ozon Bank -->
+    <article class="method method--featured">
+      <span class="recommended">Первый вариант</span>
+
       <div class="method__head">
         <span class="method__num">1</span>
-        <h3>Через посредников</h3>
-      </div>
-
-      <p>
-        Они предоставляют данные зарубежной карты для быстрой
-        и самостоятельной оплаты подписки.
-      </p>
-
-      <ul class="link-list">
-        <li>
-          <a
-            href="https://t.me/fassstru"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            @fassstru ↗
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://t.me/pakopay_bot"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            @pakopay_bot ↗
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="https://t.me/OplataZabugor_2"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            @OplataZabugor_2 ↗
-          </a>
-        </li>
-      </ul>
-
-      <p class="fine-print">
-        Это рекомендации, а не проверенные партнёры. Перед оплатой
-        изучите отзывы и не сообщайте посреднику пароль от аккаунта,
-        CVV или коды из SMS.
-      </p>
-    </article>
-
-    <article class="method">
-      <div class="method__head">
-        <span class="method__num">2</span>
         <h3>Ozon Bank</h3>
       </div>
 
       <p>
-        Можно оплачивать зарубежные сервисы из России: подписки
-        на Netflix, Spotify, YouTube, игры в Steam, PS, Xbox
-        и другие — без иностранных карт, скрытых комиссий
-        и регистрации. Более 100 сервисов доступно для быстрой
-        оплаты с российских карт.
+        Через представленный сервис можно оплачивать зарубежные
+        подписки, игры и другие цифровые товары из России.
+        В каталоге могут быть доступны ChatGPT, Netflix, Spotify,
+        YouTube, Steam, PlayStation, Xbox и другие сервисы.
       </p>
 
       <ol>
-        <li>Откройте страницу по кнопке ниже.</li>
-        <li>Найдите нужный сервис или подписку.</li>
         <li>
-          Проверьте тип подписки, срок, регион, итоговую стоимость
-          и получателя платежа.
+          Нажмите кнопку «Перейти к оплате через Ozon Bank».
         </li>
+
         <li>
-          Прочитайте условия получения и возврата. Не отправляйте
-          продавцу пароль от своего аккаунта.
+          В открывшемся каталоге найдите нужный сервис.
         </li>
+
         <li>
-          Оплатите доступным способом и сохраните чек. Инструкция
-          по активации обычно приходит на указанную почту.
+          Внимательно проверьте название подписки, срок действия,
+          регион, итоговую стоимость и получателя платежа.
+        </li>
+
+        <li>
+          Прочитайте условия получения и активации покупки.
+          Если приобретается код, убедитесь, что его регион
+          подходит для вашего аккаунта.
+        </li>
+
+        <li>
+          Проверьте правила возврата. Уже выданный код
+          может быть невозвратным.
+        </li>
+
+        <li>
+          Оплатите доступным способом и сохраните чек
+          и данные заказа.
         </li>
       </ol>
-
-      <p class="fine-print">
-        Стоимость, наличие товаров и условия возврата могут
-        меняться. Уже выданный код может быть невозвратным.
-      </p>
 
       <div class="card-action">
         <a
@@ -394,94 +396,107 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          Оплата через Ozon Bank ↗
+          Перейти к оплате через Ozon Bank ↗
         </a>
       </div>
+
+      <p class="fine-print">
+        Наличие сервисов, стоимость, комиссия и условия возврата
+        могут меняться. Проверяйте актуальную информацию
+        непосредственно перед оплатой.
+      </p>
     </article>
 
+    <!-- Способ 2: зарубежная виртуальная карта -->
     <article class="method">
       <div class="method__head">
-        <span class="method__num">3</span>
+        <span class="method__num">2</span>
         <h3>Своя зарубежная виртуальная карта</h3>
       </div>
 
       <p>
-        Этот вариант требует больше действий, но карта остаётся
-        у вас, и вы сами управляете платежами.
+        Ещё один вариант — оформить зарубежную виртуальную карту
+        и самостоятельно использовать её для оплаты подписки.
+        Этот способ может потребовать регистрации, проверки личности
+        и пополнения карты.
       </p>
 
-      <ul>
-        <li>
-          Через Telegram Mini App:
-          <a
-            href="https://wanttopay.net"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            wanttopay.net ↗
-          </a>
-        </li>
-
-        <li>
-          Через Bybit — для жителей России и СНГ: бесплатная
-          зарубежная карта Bybit за 5 минут.
-        </li>
-      </ul>
-
-      <p>
-        Перед оформлением посмотрите, как выпускается карта,
-        какие у неё плюсы и минусы и какие комиссии взимаются
-        за пополнение и оплату.
-      </p>
-
-      <div class="card-action">
+      <div class="service-links">
         <a
-          class="button button--wide"
+          class="service-link"
+          href="https://wanttopay.net"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WantToPay ↗
+          <small>
+            Перейти на сайт сервиса и проверить актуальные условия
+            оформления карты
+          </small>
+        </a>
+
+        <a
+          class="service-link"
           href="https://www.bybit.com/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Официальный сайт Bybit ↗
+          Bybit ↗
+          <small>
+            Проверить доступность карты для вашей страны,
+            требования и комиссии
+          </small>
         </a>
       </div>
 
-      <p class="fine-print" style="margin-top:16px;">
-        Условия выпуска карты зависят от сервиса и страны.
-        Проверяйте актуальные правила на его сайте.
+      <p>
+        Перед оформлением изучите стоимость выпуска карты,
+        комиссии за пополнение и платежи, правила возврата
+        и ограничения по странам.
+      </p>
+
+      <p class="fine-print">
+        Наличие виртуальной карты не гарантирует успешную оплату
+        конкретного сервиса. Платформа может отклонить платёж
+        или применить собственные региональные ограничения.
       </p>
     </article>
 
     <section class="warning">
-      <h2>Важно: о рисках</h2>
+      <h2>Важно: о рисках и безопасности</h2>
 
       <ul>
         <li>
-          Все способы рабочие, но мы не несём ответственности
-          за рекомендации. Все оплаты — на ваш страх и риск:
-          есть случаи блокировок аккаунтов и подписок
-          при использовании любых вариантов.
+          Стопроцентной гарантии успешной оплаты и дальнейшей
+          работы подписки нет. Возможны отклонение платежа,
+          отмена подписки или блокировка аккаунта.
         </li>
 
         <li>
-          100% гарантии дать невозможно. Либо вы делаете
-          собственную зарубежную карту, либо пользуетесь
-          картой знакомых.
+          Все решения об использовании сторонних сервисов
+          и оплате вы принимаете самостоятельно.
         </li>
 
         <li>
-          Рекомендуем оплачивать подписки помесячно и не брать
-          доступ сразу на 3 месяца и более, чтобы не рисковать.
+          Рекомендуется оплачивать подписку помесячно
+          и не приобретать доступ сразу на несколько месяцев,
+          чтобы уменьшить возможные финансовые риски.
         </li>
 
         <li>
-          Не передавайте никому пароль от аккаунта, код из SMS
-          и полные данные карты, если для оплаты их не требуется.
+          Не сообщайте в переписке пароль от аккаунта,
+          коды из SMS, CVV и другие конфиденциальные данные.
+        </li>
+
+        <li>
+          Перед оплатой проверяйте адрес сайта, получателя платежа,
+          итоговую сумму и условия возврата. Сохраняйте чеки.
         </li>
       </ul>
     </section>
 
     <section class="sources">
-      <h2>Официальные источники</h2>
+      <h2>Полезные официальные источники</h2>
 
       <ul>
         <li>
@@ -516,7 +531,7 @@
       </ul>
     </section>
 
-    <p style="margin-top:26px;">
+    <p class="footer-back">
       <a class="back-link" href="index.html#start">
         ← Вернуться к уроку
       </a>
