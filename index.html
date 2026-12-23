@@ -1074,5 +1074,46 @@ window.addEventListener('load', () => {
   }
 })();
 </script>
+  <script>
+/* Переход из бесплатного урока в Telegram-бота AI VISUAL LAB */
+window.addEventListener('load', () => {
+  const telegramUrl = 'https://t.me/lessonneurobot';
+  const telegramLink = document.getElementById('telegram-link');
+
+  if (telegramLink) {
+    telegramLink.href = telegramUrl;
+    telegramLink.hidden = false;
+    telegramLink.removeAttribute('hidden');
+    telegramLink.target = '_blank';
+    telegramLink.rel = 'noopener noreferrer';
+    telegramLink.innerHTML =
+      'Открыть @lessonneurobot <span aria-hidden="true">↗</span>';
+  }
+
+  const dialogText = document.getElementById('paid-dialog-text');
+
+  if (dialogText) {
+    dialogText.textContent =
+      'Откройте Telegram-бота и нажмите «Start» / «Начать». ' +
+      'Затем выберите «Видеокарусель — 200 ₽», чтобы посмотреть ' +
+      'презентацию урока и оформить заказ.';
+  }
+
+  const buttonNote = document.querySelector('.paid-button-note');
+
+  if (buttonNote) {
+    buttonNote.textContent =
+      'Переход в Telegram-бота · презентация и оформление заказа';
+  }
+
+  const instructions = document.querySelectorAll('.how-paid li');
+
+  if (instructions.length >= 3) {
+    instructions[2].textContent =
+      'В боте нажмите «🎬 Видеокарусель — 200 ₽», затем ' +
+      '«Купить урок за 200 ₽» и следуйте инструкциям.';
+  }
+});
+</script>
 </body>
 </html>
